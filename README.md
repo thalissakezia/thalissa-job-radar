@@ -1,5 +1,9 @@
 # Thalissa Job Radar
 
+![Job Radar: centenas de vagas por dia, só as que valem a pena](docs/capa.png)
+
+**[▶ Ver o painel da última execução](https://thalissakezia.github.io/thalissa-job-radar/)**: funil, saúde das fontes e recomendações, lidos direto dos relatórios a cada visita.
+
 Radar automático de vagas para encontrar oportunidades novas sem repetir resultados antigos e escolher o currículo mais adequado para cada oportunidade.
 
 ## O que este projeto mostra

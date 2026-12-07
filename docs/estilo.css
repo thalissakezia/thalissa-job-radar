@@ -1,0 +1,59 @@
+:root { --fundo: #eef1f3; --papel: #fff; --tinta: #0f2233; --tinta-2: #4b5d6c; --tinta-3: #8696a3; --linha: #d9e0e5; --sinal: #ff5a36; --sinal-esc: #c63d1c; --azul: #1c5d99; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fundo); color: var(--tinta); font: 400 16px/1.55 "Archivo", system-ui, sans-serif; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--azul); outline-offset: 2px; }
+.topo { display: flex; justify-content: space-between; align-items: center; padding: 18px clamp(16px, 4vw, 48px); font: 700 13px "Space Mono", monospace; letter-spacing: .12em; }
+.logo { display: flex; gap: 10px; align-items: center; }
+.topo a { text-decoration: none; color: var(--tinta-2); letter-spacing: .02em; font-weight: 400; }
+main { max-width: 1120px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 48px); }
+section { margin-bottom: 22px; }
+.abertura { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: center; padding: clamp(24px, 5vw, 56px) 0; }
+.sobre { font: 400 13px "Space Mono", monospace; color: var(--tinta-3); text-transform: uppercase; letter-spacing: .08em; margin: 0 0 14px; }
+h1 { font: 800 clamp(32px, 4.8vw, 54px)/1.04 "Archivo"; letter-spacing: -.025em; margin: 0 0 18px; }
+.lead { font-size: 18px; color: var(--tinta-2); margin: 0 0 18px; max-width: 600px; }
+.status { display: inline-flex; gap: 10px; align-items: center; font: 400 13px "Space Mono", monospace; background: var(--papel); border: 1px solid var(--linha); padding: 8px 14px; border-radius: 999px; margin: 0; }
+.status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--sinal); }
+.radar { width: 100%; max-width: 360px; justify-self: center; }
+.anel { fill: none; stroke: #b9c6cf; stroke-width: 1; }
+.varre { transform-origin: 150px 150px; animation: gira 6s linear infinite; }
+@keyframes gira { to { transform: rotate(360deg); } }
+.ponto { fill: var(--tinta); }
+.ponto.quente { fill: var(--sinal); }
+@media (prefers-reduced-motion: reduce) { .varre { animation: none; } }
+h2 { font: 700 21px "Archivo"; margin: 0 0 4px; letter-spacing: -.01em; }
+.sub { margin: 0 0 16px; font-size: 14px; color: var(--tinta-3); }
+.funil { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; margin-top: 14px; border-radius: 16px; overflow: hidden; }
+.etapa { background: var(--papel); padding: 20px; position: relative; }
+.etapa .n { font: 700 clamp(32px, 4vw, 46px)/1 "Space Mono", monospace; letter-spacing: -.03em; }
+.etapa .r { font-size: 14px; color: var(--tinta-2); margin-top: 8px; }
+.etapa .b { height: 6px; border-radius: 3px; background: var(--linha); margin-top: 14px; overflow: hidden; }
+.etapa .b span { display: block; height: 100%; background: var(--tinta); border-radius: 0 3px 3px 0; }
+.etapa.fim { background: var(--tinta); color: #fff; }
+.etapa.fim .r { color: #b8c4cd; }
+.etapa.fim .b { background: #2b4054; }
+.etapa.fim .b span { background: var(--sinal); }
+.duas { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.cartao { background: var(--papel); border: 1px solid var(--linha); border-radius: 16px; padding: 22px 24px; }
+.linha { display: grid; grid-template-columns: 110px 1fr 70px; gap: 12px; align-items: center; padding: 9px 0; border-bottom: 1px solid #edf1f4; font-size: 14px; }
+.linha:last-child { border: 0; }
+.linha .barra { height: 12px; background: #edf1f4; border-radius: 0 4px 4px 0; overflow: hidden; }
+.linha .barra span { display: block; height: 100%; background: var(--tinta); border-radius: 0 4px 4px 0; }
+.linha.destaque .barra span { background: var(--sinal); }
+.linha b { font: 700 14px "Space Mono", monospace; text-align: right; }
+.linha small { grid-column: 2 / -1; color: var(--tinta-3); font-size: 12.5px; margin-top: -6px; }
+.ok { color: #1d7a4d; }
+.etapas { list-style: none; padding: 0; margin: 16px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; counter-reset: e; background: var(--linha); border: 1px solid var(--linha); border-radius: 12px; overflow: hidden; }
+.etapas li { background: var(--papel); padding: 16px 18px; counter-increment: e; }
+.etapas li::before { content: "0" counter(e); font: 700 12px "Space Mono", monospace; color: var(--sinal-esc); display: block; margin-bottom: 6px; }
+.etapas b { display: block; font-size: 16px; }
+.etapas span { font-size: 14px; color: var(--tinta-2); }
+.nota { font-size: 13.5px; color: var(--tinta-3); margin: 16px 0 0; }
+.rodape { max-width: 1120px; margin: 0 auto; padding: 18px clamp(16px, 4vw, 48px) 40px; font-size: 13px; color: var(--tinta-3); }
+@media (max-width: 860px) {
+  .abertura { grid-template-columns: 1fr; }
+  .radar { max-width: 220px; grid-row: 1; justify-self: start; }
+  .funil { grid-template-columns: 1fr 1fr; }
+  .duas { grid-template-columns: 1fr; }
+  .etapas { grid-template-columns: 1fr; }
+}

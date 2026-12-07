@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Radar · pipeline automático de vagas</title>
+<meta name="description" content="Robô que coleta vagas de 4 fontes, remove repetidas, compara com 3 perfis de currículo e gera um relatório 3 vezes ao dia.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230f2233'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23ff5a36' stroke-width='2'/%3E%3Cpath d='M16 16 L27 9' stroke='%23ff5a36' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo"><span class="logo"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="9" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 16 L27 9" stroke="#ff5a36" stroke-width="3" stroke-linecap="round"/></svg>JOB RADAR</span><a href="https://github.com/thalissakezia/thalissa-job-radar">Código ↗</a></header>
+<main>
+  <section class="abertura">
+    <div>
+      <p class="sobre">Automação · ETL · Python · GitHub Actions</p>
+      <h1>Um robô que lê centenas de vagas por dia e entrega só as que valem a pena.</h1>
+      <p class="lead">Coleta 4 fontes, padroniza os campos, descarta repetidas e vagas fora das regras, e calcula a compatibilidade com 3 perfis de currículo. Roda sozinho 3 vezes ao dia.</p>
+      <p class="status" id="status">Carregando a última execução…</p>
+    </div>
+    <svg class="radar" viewBox="0 0 300 300" aria-hidden="true">
+      <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ff5a36" stop-opacity="0"/><stop offset="1" stop-color="#ff5a36" stop-opacity=".45"/></linearGradient></defs>
+      <circle cx="150" cy="150" r="140" class="anel"/><circle cx="150" cy="150" r="100" class="anel"/><circle cx="150" cy="150" r="60" class="anel"/><circle cx="150" cy="150" r="20" class="anel"/>
+      <path d="M150 10V290M10 150H290" class="anel"/>
+      <g class="varre"><path d="M150 150 L150 10 A140 140 0 0 1 271 80 Z" fill="url(#g)"/></g>
+      <g id="pontos"></g>
+    </svg>
+  </section>
+
+  <section>
+    <h2>Funil da última execução</h2>
+    <div class="funil" id="funil"></div>
+  </section>
+
+  <section class="duas">
+    <div class="cartao">
+      <h2>Saúde das fontes</h2>
+      <p class="sub">Resultados brutos e requisições na última execução</p>
+      <div id="fontes"></div>
+    </div>
+    <div class="cartao">
+      <h2>Vagas aprovadas pelos filtros</h2>
+      <p class="sub" id="sub-aprov">Por recomendação do sistema</p>
+      <div id="recom"></div>
+    </div>
+  </section>
+
+  <section class="cartao">
+    <h2>Como funciona</h2>
+    <ol class="etapas">
+      <li><b>Coleta</b><span>Gupy, FreeHire, LinkedIn e Indeed, com termos de busca por perfil.</span></li>
+      <li><b>Padronização</b><span>Modalidade, salário em R$, cidade e data no mesmo formato.</span></li>
+      <li><b>Sem repetidas</b><span>Guarda o que já viu e só avisa vagas novas.</span></li>
+      <li><b>Regras objetivas</b><span>Descarta salário abaixo do mínimo, local fora do alvo e cargos fora do escopo.</span></li>
+      <li><b>Compatibilidade</b><span>Compara com 3 perfis de currículo e mostra pontos atendidos e lacunas.</span></li>
+      <li><b>Relatório</b><span>Publica a lista no repositório, com testes antes de cada execução.</span></li>
+    </ol>
+    <p class="nota">Quando a fonte não traz a descrição completa, a pontuação é limitada e marcada como confiança baixa, para não fingir precisão. Esta página lê os números direto dos relatórios do repositório a cada visita.</p>
+  </section>
+</main>
+<footer class="rodape">Feito por <a href="https://github.com/thalissakezia">Thalissa Kezia</a></footer>
+<script src="radar.js"></script>
+</body>
+</html>
