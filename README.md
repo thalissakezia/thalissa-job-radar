@@ -2,6 +2,13 @@
 
 Radar automático de vagas para encontrar oportunidades novas sem repetir resultados antigos e escolher o currículo mais adequado para cada oportunidade.
 
+## O que este projeto mostra
+
+- **Pipeline de dados de ponta a ponta (ETL):** coleta de 4 fontes, padronização de campos (modalidade, salário em R$, cidade), remoção de repetidas e relatório final.
+- **Controle de qualidade:** quando a fonte não traz a descrição completa, a pontuação é limitada e marcada como confiança baixa, em vez de fingir precisão.
+- **Indicador próprio:** percentual de compatibilidade entre vaga e perfil, com pontos atendidos e lacunas.
+- **Automação confiável:** roda sozinho 3 vezes ao dia pelo GitHub Actions, com testes automáticos antes de cada execução.
+
 ## Fontes atuais
 
 - **Gupy**
