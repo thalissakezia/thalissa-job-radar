@@ -1,0 +1,48 @@
+name: Vagas públicas (buscador)
+
+on:
+  workflow_dispatch:
+    inputs:
+      sondar:
+        description: "Testar a lista de empresas candidatas (não salva nada)"
+        type: boolean
+        default: false
+  schedule:
+    # 06:00 e 18:00 em Brasília (UTC-3). Remotive pede no máximo 4 consultas por dia.
+    - cron: "0 9,21 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: thalissa-job-radar
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Testes
+        run: python -m unittest discover -s tests -p "test_coletor*.py" -v
+      - name: Sondar empresas
+        if: ${{ inputs.sondar }}
+        run: python coletor/coletar_vagas.py --sondar coletor/candidatas_ats.json
+      - name: Coletar vagas
+        if: ${{ !inputs.sondar }}
+        run: python coletor/coletar_vagas.py
+      - name: Publicar
+        if: ${{ !inputs.sondar }}
+        shell: bash
+        run: |
+          git config user.name "thalissa-job-radar[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/dados/vagas.json
+          if git diff --cached --quiet; then echo "Sem mudanças."; exit 0; fi
+          git commit -m "dados: atualizar vagas públicas"
+          git pull --rebase origin main
+          git push

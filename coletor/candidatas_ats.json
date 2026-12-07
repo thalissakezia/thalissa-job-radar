@@ -1,0 +1,20 @@
+{
+  "Nubank": ["nubank"], "QuintoAndar": ["quintoandar"], "Wildlife Studios": ["wildlifestudios"], "VTEX": ["vtex"],
+  "CloudWalk": ["cloudwalk"], "Loft": ["loft"], "Creditas": ["creditas"], "Wellhub (Gympass)": ["gympass", "wellhub"],
+  "EBANX": ["ebanx"], "Olist": ["olist"], "Hotmart": ["hotmart"], "PicPay": ["picpay"], "Stone": ["stone", "stoneco"],
+  "iFood": ["ifood"], "Zenvia": ["zenvia"], "Cora": ["cora"], "Neon": ["neon", "banconeon"], "Dock": ["dock", "dockfinance"],
+  "Pismo": ["pismo"], "Buser": ["buser"], "Cobli": ["cobli"], "Conta Simples": ["contasimples"], "Kovi": ["kovi"],
+  "Loggi": ["loggi"], "MadeiraMadeira": ["madeiramadeira"], "Nuvemshop": ["nuvemshop", "tiendanube"], "Conta Azul": ["contaazul"],
+  "RD Station": ["rdstation"], "Hurb": ["hurb"], "unico": ["unico", "unicoidtech"], "idwall": ["idwall"], "Blip": ["blip", "take"],
+  "Jusbrasil": ["jusbrasil"], "Sympla": ["sympla"], "Asaas": ["asaas"], "Gupy": ["gupy"], "Trybe": ["trybe", "betrybe"],
+  "Alura": ["alura"], "Descomplica": ["descomplica"], "Mercado Bitcoin": ["mercadobitcoin"], "Vindi": ["vindi"],
+  "Pipefy": ["pipefy"], "CI&T": ["ciandt"], "Zup": ["zup", "zupinnovation"], "Thoughtworks": ["thoughtworks"],
+  "Deel": ["deel"], "Remote": ["remote", "remotecom"], "Toptal": ["toptal"], "GitLab": ["gitlab"], "Automattic": ["automattic"],
+  "Revelo": ["revelo"], "BairesDev": ["bairesdev"], "Wizeline": ["wizeline"], "Rappi": ["rappi"], "Mercado Livre": ["mercadolibre"],
+  "Kavak": ["kavak"], "Clip": ["clip"], "Bitso": ["bitso"], "Vercel": ["vercel"], "Canonical": ["canonical"],
+  "Hostinger": ["hostinger"], "Sanar": ["sanar"], "Dasa": ["dasa"], "Sami": ["sami"], "Alice": ["alice"], "Vittude": ["vittude"],
+  "Petlove": ["petlove"], "Cielo": ["cielo"], "Arco Educação": ["arco", "arcoeducacao"], "Gran": ["gran", "grancursos"],
+  "Contabilizei": ["contabilizei"], "Omie": ["omie"], "Agibank": ["agibank"], "Will Bank": ["willbank"], "Open Co": ["openco"],
+  "Celcoin": ["celcoin"], "Swile": ["swile"], "Flash": ["flash", "flashapp"], "Caju": ["caju"], "Tractian": ["tractian"],
+  "Solides": ["solides"], "Dinheirow": ["dinheirow"], "Plurall": ["plurall"]
+}

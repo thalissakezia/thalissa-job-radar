@@ -1,0 +1,1599 @@
+{
+ "versao": 1,
+ "nota": "Vocabulário compartilhado pelo coletor (Python) e pela página (JavaScript). Termos já normalizados: minúsculas e sem acentos.",
+ "stopwords": [
+  "a",
+  "ability",
+  "able",
+  "about",
+  "across",
+  "all",
+  "also",
+  "an",
+  "and",
+  "ano",
+  "anos",
+  "any",
+  "ao",
+  "aos",
+  "are",
+  "area",
+  "areas",
+  "as",
+  "at",
+  "ate",
+  "atividade",
+  "atividades",
+  "atuacao",
+  "atuar",
+  "based",
+  "be",
+  "been",
+  "being",
+  "bem",
+  "beneficio",
+  "beneficios",
+  "both",
+  "buscamos",
+  "by",
+  "cada",
+  "can",
+  "candidata",
+  "candidate",
+  "candidates",
+  "candidato",
+  "candidatos",
+  "com",
+  "como",
+  "companies",
+  "company",
+  "con",
+  "conhecimento",
+  "conhecimentos",
+  "could",
+  "da",
+  "das",
+  "day",
+  "days",
+  "de",
+  "del",
+  "desejaveis",
+  "desejavel",
+  "dia",
+  "dias",
+  "did",
+  "diferenciais",
+  "diferencial",
+  "do",
+  "does",
+  "dos",
+  "e",
+  "each",
+  "el",
+  "ela",
+  "elas",
+  "ele",
+  "eles",
+  "em",
+  "empresa",
+  "empresas",
+  "en",
+  "entre",
+  "equipe",
+  "essa",
+  "esse",
+  "esta",
+  "estar",
+  "este",
+  "etc",
+  "excellent",
+  "experience",
+  "experiences",
+  "experiencia",
+  "experiencias",
+  "few",
+  "foi",
+  "for",
+  "from",
+  "good",
+  "great",
+  "had",
+  "has",
+  "have",
+  "he",
+  "help",
+  "her",
+  "here",
+  "his",
+  "how",
+  "i",
+  "if",
+  "in",
+  "include",
+  "includes",
+  "including",
+  "into",
+  "is",
+  "isso",
+  "isto",
+  "it",
+  "its",
+  "ja",
+  "job",
+  "jobs",
+  "join",
+  "just",
+  "knowledge",
+  "la",
+  "las",
+  "like",
+  "looking",
+  "los",
+  "mais",
+  "make",
+  "may",
+  "me",
+  "menos",
+  "mes",
+  "meses",
+  "might",
+  "month",
+  "months",
+  "more",
+  "most",
+  "muita",
+  "muito",
+  "must",
+  "my",
+  "na",
+  "nao",
+  "nas",
+  "new",
+  "nice",
+  "no",
+  "nos",
+  "nossa",
+  "nossas",
+  "nosso",
+  "nossos",
+  "not",
+  "o",
+  "of",
+  "on",
+  "onde",
+  "only",
+  "oportunidade",
+  "oportunidades",
+  "opportunity",
+  "or",
+  "os",
+  "other",
+  "ou",
+  "our",
+  "ours",
+  "out",
+  "over",
+  "own",
+  "para",
+  "pela",
+  "pelas",
+  "pelo",
+  "pelos",
+  "per",
+  "pessoa",
+  "pessoas",
+  "plus",
+  "por",
+  "position",
+  "pra",
+  "procuramos",
+  "quais",
+  "qual",
+  "quando",
+  "que",
+  "requirement",
+  "requirements",
+  "requisito",
+  "requisitos",
+  "responsabilidade",
+  "responsabilidades",
+  "responsibilities",
+  "responsibility",
+  "role",
+  "roles",
+  "same",
+  "sao",
+  "se",
+  "seeking",
+  "sem",
+  "sendo",
+  "ser",
+  "sera",
+  "seu",
+  "seus",
+  "shall",
+  "she",
+  "should",
+  "sim",
+  "skill",
+  "skills",
+  "so",
+  "sob",
+  "sobre",
+  "some",
+  "strong",
+  "sua",
+  "suas",
+  "such",
+  "tambem",
+  "team",
+  "teams",
+  "ter",
+  "than",
+  "that",
+  "the",
+  "their",
+  "them",
+  "then",
+  "there",
+  "these",
+  "they",
+  "this",
+  "those",
+  "time",
+  "to",
+  "toda",
+  "todas",
+  "todo",
+  "todos",
+  "too",
+  "trabalhar",
+  "trabalho",
+  "um",
+  "uma",
+  "umas",
+  "un",
+  "una",
+  "under",
+  "uns",
+  "up",
+  "us",
+  "use",
+  "used",
+  "using",
+  "vaga",
+  "vagas",
+  "very",
+  "via",
+  "voce",
+  "voces",
+  "was",
+  "we",
+  "well",
+  "were",
+  "what",
+  "when",
+  "where",
+  "which",
+  "who",
+  "whom",
+  "will",
+  "with",
+  "within",
+  "without",
+  "work",
+  "working",
+  "would",
+  "y",
+  "year",
+  "years",
+  "you",
+  "your",
+  "yours"
+ ],
+ "sinonimos": {
+  "desenvolvedor": "developer",
+  "desenvolvedora": "developer",
+  "programador": "developer",
+  "programadora": "developer",
+  "dev": "developer",
+  "devs": "developer",
+  "developers": "developer",
+  "engenheiro": "engineer",
+  "engenheira": "engineer",
+  "engenharia": "engineering",
+  "engineers": "engineer",
+  "analista": "analyst",
+  "analistas": "analyst",
+  "analysts": "analyst",
+  "analise": "analysis",
+  "analises": "analysis",
+  "analytics": "analysis",
+  "analitico": "analysis",
+  "analitica": "analysis",
+  "dados": "data",
+  "dado": "data",
+  "cientista": "scientist",
+  "ciencia": "science",
+  "assistente": "assistant",
+  "assistentes": "assistant",
+  "auxiliar": "assistant",
+  "auxiliares": "assistant",
+  "suporte": "support",
+  "atendimento": "service",
+  "cliente": "customer",
+  "clientes": "customer",
+  "customers": "customer",
+  "vendas": "sales",
+  "vendedor": "sales",
+  "vendedora": "sales",
+  "comercial": "sales",
+  "seller": "sales",
+  "financeiro": "finance",
+  "financeira": "finance",
+  "financas": "finance",
+  "financial": "finance",
+  "contabil": "accounting",
+  "contabilidade": "accounting",
+  "contador": "accountant",
+  "contadora": "accountant",
+  "administrativo": "administrative",
+  "administrativa": "administrative",
+  "administracao": "administration",
+  "operacoes": "operations",
+  "operacao": "operations",
+  "operacional": "operations",
+  "ops": "operations",
+  "projetos": "project",
+  "projeto": "project",
+  "projects": "project",
+  "produto": "product",
+  "produtos": "product",
+  "products": "product",
+  "gerente": "manager",
+  "gestor": "manager",
+  "gestora": "manager",
+  "gestao": "management",
+  "gerenciamento": "management",
+  "coordenador": "coordinator",
+  "coordenadora": "coordinator",
+  "coordenacao": "coordination",
+  "lider": "lead",
+  "lideranca": "leadership",
+  "leader": "lead",
+  "estagio": "intern",
+  "estagiario": "intern",
+  "estagiaria": "intern",
+  "internship": "intern",
+  "junior": "junior",
+  "jr": "junior",
+  "pleno": "mid",
+  "senior": "senior",
+  "sr": "senior",
+  "relatorios": "reports",
+  "relatorio": "reports",
+  "report": "reports",
+  "reporting": "reports",
+  "indicadores": "kpi",
+  "indicador": "kpi",
+  "kpis": "kpi",
+  "metricas": "metrics",
+  "metrica": "metrics",
+  "planilhas": "spreadsheet",
+  "planilha": "spreadsheet",
+  "spreadsheets": "spreadsheet",
+  "banco": "database",
+  "databases": "database",
+  "testes": "testing",
+  "teste": "testing",
+  "tests": "testing",
+  "test": "testing",
+  "qualidade": "quality",
+  "seguranca": "security",
+  "redes": "network",
+  "rede": "network",
+  "networking": "network",
+  "infraestrutura": "infrastructure",
+  "nuvem": "cloud",
+  "marketing": "marketing",
+  "conteudo": "content",
+  "midias": "media",
+  "midia": "media",
+  "sociais": "social",
+  "design": "design",
+  "designer": "designer",
+  "recursos": "resources",
+  "humanos": "human",
+  "recrutamento": "recruiting",
+  "recruitment": "recruiting",
+  "selecao": "selection",
+  "logistica": "logistics",
+  "compras": "purchasing",
+  "procurement": "purchasing",
+  "estoque": "inventory",
+  "juridico": "legal",
+  "advogado": "lawyer",
+  "advogada": "lawyer",
+  "professor": "teacher",
+  "professora": "teacher",
+  "ensino": "teaching",
+  "educacao": "education",
+  "saude": "health",
+  "enfermagem": "nursing",
+  "enfermeiro": "nurse",
+  "enfermeira": "nurse",
+  "remoto": "remote",
+  "remota": "remote",
+  "home": "remote",
+  "hibrido": "hybrid",
+  "hibrida": "hybrid",
+  "presencial": "onsite",
+  "automacao": "automation",
+  "automacoes": "automation",
+  "automatizar": "automation",
+  "integracao": "integration",
+  "integracoes": "integration",
+  "integrations": "integration",
+  "aplicacoes": "application",
+  "aplicacao": "application",
+  "applications": "application",
+  "aplicativo": "app",
+  "aplicativos": "app",
+  "apps": "app",
+  "sistemas": "system",
+  "sistema": "system",
+  "systems": "system",
+  "web": "web",
+  "site": "website",
+  "sites": "website",
+  "websites": "website",
+  "visualizacao": "visualization",
+  "dashboards": "dashboard",
+  "paineis": "dashboard",
+  "painel": "dashboard",
+  "negocio": "business",
+  "negocios": "business",
+  "inteligencia": "intelligence",
+  "artificial": "artificial",
+  "aprendizado": "learning",
+  "maquina": "machine",
+  "cadastro": "registration",
+  "cadastros": "registration",
+  "implantacao": "implementation",
+  "implementacao": "implementation",
+  "onboarding": "implementation",
+  "ingles": "english",
+  "espanhol": "spanish",
+  "portugues": "portuguese"
+ },
+ "competencias": [
+  {
+   "id": "python",
+   "nome": "Python",
+   "grupo": "Programação",
+   "termos": [
+    "python",
+    "pandas",
+    "numpy",
+    "django",
+    "flask",
+    "fastapi"
+   ]
+  },
+  {
+   "id": "pandas",
+   "nome": "Pandas",
+   "grupo": "Dados",
+   "termos": [
+    "pandas"
+   ]
+  },
+  {
+   "id": "javascript",
+   "nome": "JavaScript",
+   "grupo": "Programação",
+   "termos": [
+    "javascript",
+    "js",
+    "ecmascript",
+    "es6"
+   ]
+  },
+  {
+   "id": "typescript",
+   "nome": "TypeScript",
+   "grupo": "Programação",
+   "termos": [
+    "typescript"
+   ]
+  },
+  {
+   "id": "java",
+   "nome": "Java",
+   "grupo": "Programação",
+   "termos": [
+    "java",
+    "spring",
+    "spring boot",
+    "springboot"
+   ]
+  },
+  {
+   "id": "csharp",
+   "nome": "C#",
+   "grupo": "Programação",
+   "termos": [
+    "c#",
+    "csharp",
+    ".net",
+    "dotnet",
+    "asp.net"
+   ]
+  },
+  {
+   "id": "cpp",
+   "nome": "C/C++",
+   "grupo": "Programação",
+   "termos": [
+    "c++",
+    "cpp"
+   ]
+  },
+  {
+   "id": "go",
+   "nome": "Go",
+   "grupo": "Programação",
+   "termos": [
+    "golang"
+   ]
+  },
+  {
+   "id": "rust",
+   "nome": "Rust",
+   "grupo": "Programação",
+   "termos": [
+    "rust"
+   ]
+  },
+  {
+   "id": "php",
+   "nome": "PHP",
+   "grupo": "Programação",
+   "termos": [
+    "php",
+    "laravel",
+    "wordpress"
+   ]
+  },
+  {
+   "id": "ruby",
+   "nome": "Ruby",
+   "grupo": "Programação",
+   "termos": [
+    "ruby",
+    "rails",
+    "ruby on rails"
+   ]
+  },
+  {
+   "id": "kotlin",
+   "nome": "Kotlin",
+   "grupo": "Programação",
+   "termos": [
+    "kotlin"
+   ]
+  },
+  {
+   "id": "swift",
+   "nome": "Swift",
+   "grupo": "Programação",
+   "termos": [
+    "swift",
+    "swiftui"
+   ]
+  },
+  {
+   "id": "dart",
+   "nome": "Flutter/Dart",
+   "grupo": "Programação",
+   "termos": [
+    "flutter",
+    "dart"
+   ]
+  },
+  {
+   "id": "rlang",
+   "nome": "R",
+   "grupo": "Dados",
+   "termos": [
+    "rstudio",
+    "linguagem r",
+    "r language",
+    "tidyverse",
+    "ggplot2"
+   ]
+  },
+  {
+   "id": "html_css",
+   "nome": "HTML e CSS",
+   "grupo": "Front-end",
+   "termos": [
+    "html",
+    "html5",
+    "css",
+    "css3",
+    "sass",
+    "scss",
+    "tailwind",
+    "bootstrap"
+   ]
+  },
+  {
+   "id": "react",
+   "nome": "React",
+   "grupo": "Front-end",
+   "termos": [
+    "react",
+    "reactjs",
+    "react.js",
+    "next.js",
+    "nextjs",
+    "react native"
+   ]
+  },
+  {
+   "id": "vue",
+   "nome": "Vue",
+   "grupo": "Front-end",
+   "termos": [
+    "vue",
+    "vuejs",
+    "vue.js",
+    "nuxt"
+   ]
+  },
+  {
+   "id": "angular",
+   "nome": "Angular",
+   "grupo": "Front-end",
+   "termos": [
+    "angular",
+    "angularjs"
+   ]
+  },
+  {
+   "id": "node",
+   "nome": "Node.js",
+   "grupo": "Back-end",
+   "termos": [
+    "node",
+    "nodejs",
+    "node.js",
+    "express",
+    "nestjs"
+   ]
+  },
+  {
+   "id": "api",
+   "nome": "APIs REST",
+   "grupo": "Back-end",
+   "termos": [
+    "api",
+    "apis",
+    "rest",
+    "restful",
+    "graphql",
+    "webhook",
+    "webhooks"
+   ]
+  },
+  {
+   "id": "sql",
+   "nome": "SQL",
+   "grupo": "Dados",
+   "termos": [
+    "sql",
+    "mysql",
+    "postgresql",
+    "postgres",
+    "sql server",
+    "t-sql",
+    "pl/sql",
+    "sqlite",
+    "oracle database",
+    "consultas sql"
+   ]
+  },
+  {
+   "id": "nosql",
+   "nome": "NoSQL",
+   "grupo": "Dados",
+   "termos": [
+    "nosql",
+    "mongodb",
+    "mongo",
+    "redis",
+    "dynamodb",
+    "firebase",
+    "firestore",
+    "cassandra"
+   ]
+  },
+  {
+   "id": "excel",
+   "nome": "Excel",
+   "grupo": "Dados",
+   "termos": [
+    "excel",
+    "procv",
+    "vlookup",
+    "xlookup",
+    "procx",
+    "tabela dinamica",
+    "tabelas dinamicas",
+    "pivot table",
+    "pivot tables",
+    "vba",
+    "macros",
+    "planilha",
+    "planilhas",
+    "spreadsheet",
+    "spreadsheets",
+    "google sheets"
+   ]
+  },
+  {
+   "id": "powerbi",
+   "nome": "Power BI",
+   "grupo": "Dados",
+   "termos": [
+    "power bi",
+    "powerbi",
+    "dax",
+    "power query",
+    "linguagem m"
+   ]
+  },
+  {
+   "id": "tableau",
+   "nome": "Tableau",
+   "grupo": "Dados",
+   "termos": [
+    "tableau"
+   ]
+  },
+  {
+   "id": "looker",
+   "nome": "Looker / Looker Studio",
+   "grupo": "Dados",
+   "termos": [
+    "looker",
+    "looker studio",
+    "data studio",
+    "google data studio"
+   ]
+  },
+  {
+   "id": "bi",
+   "nome": "Business Intelligence",
+   "grupo": "Dados",
+   "termos": [
+    "business intelligence",
+    "dashboard",
+    "dashboards",
+    "paineis",
+    "kpi",
+    "kpis",
+    "indicadores",
+    "visualizacao de dados",
+    "data visualization"
+   ]
+  },
+  {
+   "id": "etl",
+   "nome": "ETL / pipelines",
+   "grupo": "Dados",
+   "termos": [
+    "etl",
+    "elt",
+    "pipeline de dados",
+    "pipelines de dados",
+    "data pipeline",
+    "data pipelines",
+    "airflow",
+    "dbt",
+    "data warehouse",
+    "datawarehouse",
+    "data lake",
+    "modelagem de dados",
+    "data modeling"
+   ]
+  },
+  {
+   "id": "bigdata",
+   "nome": "Big Data",
+   "grupo": "Dados",
+   "termos": [
+    "spark",
+    "pyspark",
+    "hadoop",
+    "databricks",
+    "kafka",
+    "bigquery",
+    "snowflake",
+    "redshift"
+   ]
+  },
+  {
+   "id": "estatistica",
+   "nome": "Estatística",
+   "grupo": "Dados",
+   "termos": [
+    "estatistica",
+    "statistics",
+    "statistical",
+    "regressao",
+    "regression",
+    "teste a/b",
+    "a/b testing",
+    "ab testing"
+   ]
+  },
+  {
+   "id": "ml",
+   "nome": "Machine Learning",
+   "grupo": "Dados",
+   "termos": [
+    "machine learning",
+    "aprendizado de maquina",
+    "scikit-learn",
+    "sklearn",
+    "tensorflow",
+    "pytorch",
+    "keras",
+    "deep learning",
+    "modelos preditivos",
+    "predictive models",
+    "xgboost"
+   ]
+  },
+  {
+   "id": "ia",
+   "nome": "IA generativa / LLM",
+   "grupo": "Dados",
+   "termos": [
+    "inteligencia artificial",
+    "artificial intelligence",
+    "llm",
+    "llms",
+    "ia generativa",
+    "generative ai",
+    "genai",
+    "chatgpt",
+    "openai",
+    "langchain",
+    "prompt",
+    "prompts",
+    "rag",
+    "groq"
+   ]
+  },
+  {
+   "id": "nlp",
+   "nome": "NLP",
+   "grupo": "Dados",
+   "termos": [
+    "nlp",
+    "processamento de linguagem natural",
+    "natural language processing"
+   ]
+  },
+  {
+   "id": "streamlit",
+   "nome": "Streamlit",
+   "grupo": "Dados",
+   "termos": [
+    "streamlit"
+   ]
+  },
+  {
+   "id": "git",
+   "nome": "Git / GitHub",
+   "grupo": "Ferramentas",
+   "termos": [
+    "git",
+    "github",
+    "gitlab",
+    "bitbucket",
+    "versionamento"
+   ]
+  },
+  {
+   "id": "cicd",
+   "nome": "CI/CD",
+   "grupo": "DevOps",
+   "termos": [
+    "ci/cd",
+    "ci cd",
+    "github actions",
+    "jenkins",
+    "gitlab ci",
+    "integracao continua",
+    "continuous integration"
+   ]
+  },
+  {
+   "id": "docker",
+   "nome": "Docker / Kubernetes",
+   "grupo": "DevOps",
+   "termos": [
+    "docker",
+    "kubernetes",
+    "k8s",
+    "containers",
+    "container"
+   ]
+  },
+  {
+   "id": "cloud_aws",
+   "nome": "AWS",
+   "grupo": "Cloud",
+   "termos": [
+    "aws",
+    "amazon web services",
+    "ec2",
+    "s3",
+    "lambda"
+   ]
+  },
+  {
+   "id": "cloud_azure",
+   "nome": "Azure",
+   "grupo": "Cloud",
+   "termos": [
+    "azure",
+    "microsoft azure"
+   ]
+  },
+  {
+   "id": "cloud_gcp",
+   "nome": "Google Cloud",
+   "grupo": "Cloud",
+   "termos": [
+    "gcp",
+    "google cloud"
+   ]
+  },
+  {
+   "id": "linux",
+   "nome": "Linux",
+   "grupo": "Infraestrutura",
+   "termos": [
+    "linux",
+    "ubuntu",
+    "bash",
+    "shell script",
+    "shell scripting"
+   ]
+  },
+  {
+   "id": "redes",
+   "nome": "Redes",
+   "grupo": "Infraestrutura",
+   "termos": [
+    "redes de computadores",
+    "tcp/ip",
+    "networking",
+    "dns",
+    "vpn",
+    "firewall",
+    "cisco"
+   ]
+  },
+  {
+   "id": "windows",
+   "nome": "Windows / Active Directory",
+   "grupo": "Infraestrutura",
+   "termos": [
+    "windows server",
+    "active directory",
+    "office 365",
+    "microsoft 365",
+    "m365",
+    "intune"
+   ]
+  },
+  {
+   "id": "seguranca",
+   "nome": "Segurança da informação",
+   "grupo": "Infraestrutura",
+   "termos": [
+    "seguranca da informacao",
+    "information security",
+    "cybersecurity",
+    "ciberseguranca",
+    "lgpd",
+    "gdpr",
+    "iso 27001",
+    "pentest"
+   ]
+  },
+  {
+   "id": "qa",
+   "nome": "Testes / QA",
+   "grupo": "Qualidade",
+   "termos": [
+    "qa",
+    "quality assurance",
+    "testes automatizados",
+    "automated testing",
+    "selenium",
+    "cypress",
+    "playwright",
+    "jest",
+    "pytest",
+    "unit tests",
+    "testes unitarios"
+   ]
+  },
+  {
+   "id": "mobile",
+   "nome": "Mobile",
+   "grupo": "Programação",
+   "termos": [
+    "android",
+    "ios",
+    "mobile",
+    "react native",
+    "flutter"
+   ]
+  },
+  {
+   "id": "ux",
+   "nome": "UX/UI",
+   "grupo": "Design",
+   "termos": [
+    "ux",
+    "ui",
+    "ux/ui",
+    "ui/ux",
+    "user experience",
+    "experiencia do usuario",
+    "usabilidade",
+    "usability",
+    "wireframe",
+    "wireframes",
+    "prototipo",
+    "prototipos",
+    "prototyping"
+   ]
+  },
+  {
+   "id": "figma",
+   "nome": "Figma",
+   "grupo": "Design",
+   "termos": [
+    "figma",
+    "adobe xd",
+    "sketch"
+   ]
+  },
+  {
+   "id": "design_grafico",
+   "nome": "Design gráfico",
+   "grupo": "Design",
+   "termos": [
+    "photoshop",
+    "illustrator",
+    "indesign",
+    "canva",
+    "design grafico",
+    "graphic design",
+    "identidade visual",
+    "branding"
+   ]
+  },
+  {
+   "id": "video",
+   "nome": "Edição de vídeo",
+   "grupo": "Design",
+   "termos": [
+    "premiere",
+    "after effects",
+    "edicao de video",
+    "video editing",
+    "capcut",
+    "davinci"
+   ]
+  },
+  {
+   "id": "marketing_digital",
+   "nome": "Marketing digital",
+   "grupo": "Marketing",
+   "termos": [
+    "marketing digital",
+    "digital marketing",
+    "trafego pago",
+    "paid media",
+    "google ads",
+    "meta ads",
+    "facebook ads",
+    "performance marketing",
+    "inbound",
+    "inbound marketing",
+    "email marketing",
+    "funil de vendas"
+   ]
+  },
+  {
+   "id": "seo",
+   "nome": "SEO",
+   "grupo": "Marketing",
+   "termos": [
+    "seo",
+    "otimizacao para buscadores",
+    "search engine optimization"
+   ]
+  },
+  {
+   "id": "analytics_web",
+   "nome": "Google Analytics",
+   "grupo": "Marketing",
+   "termos": [
+    "google analytics",
+    "ga4",
+    "google tag manager",
+    "gtm",
+    "web analytics"
+   ]
+  },
+  {
+   "id": "social",
+   "nome": "Redes sociais / conteúdo",
+   "grupo": "Marketing",
+   "termos": [
+    "social media",
+    "midias sociais",
+    "redes sociais",
+    "instagram",
+    "tiktok",
+    "copywriting",
+    "redacao",
+    "content marketing",
+    "marketing de conteudo",
+    "criacao de conteudo"
+   ]
+  },
+  {
+   "id": "crm",
+   "nome": "CRM",
+   "grupo": "Vendas",
+   "termos": [
+    "crm",
+    "salesforce",
+    "hubspot",
+    "pipedrive",
+    "rd station",
+    "zoho"
+   ]
+  },
+  {
+   "id": "vendas",
+   "nome": "Vendas / prospecção",
+   "grupo": "Vendas",
+   "termos": [
+    "vendas",
+    "sales",
+    "prospeccao",
+    "prospecting",
+    "inside sales",
+    "sdr",
+    "bdr",
+    "closer",
+    "account executive",
+    "negociacao",
+    "negotiation",
+    "cold call",
+    "outbound",
+    "metas comerciais"
+   ]
+  },
+  {
+   "id": "cs",
+   "nome": "Customer Success",
+   "grupo": "Atendimento",
+   "termos": [
+    "customer success",
+    "sucesso do cliente",
+    "churn",
+    "retencao de clientes",
+    "retention",
+    "nps",
+    "csat"
+   ]
+  },
+  {
+   "id": "atendimento",
+   "nome": "Atendimento ao cliente",
+   "grupo": "Atendimento",
+   "termos": [
+    "atendimento ao cliente",
+    "customer service",
+    "customer support",
+    "atendimento",
+    "sac",
+    "call center",
+    "telemarketing",
+    "help desk",
+    "helpdesk",
+    "service desk",
+    "suporte ao cliente",
+    "suporte tecnico",
+    "technical support",
+    "zendesk",
+    "freshdesk",
+    "intercom",
+    "chat",
+    "tickets",
+    "chamados"
+   ]
+  },
+  {
+   "id": "suporte_ti",
+   "nome": "Suporte de TI (N1/N2)",
+   "grupo": "Infraestrutura",
+   "termos": [
+    "suporte n1",
+    "suporte n2",
+    "nivel 1",
+    "nivel 2",
+    "tier 1",
+    "tier 2",
+    "it support",
+    "suporte de ti",
+    "manutencao de computadores",
+    "troubleshooting",
+    "glpi",
+    "itil"
+   ]
+  },
+  {
+   "id": "erp",
+   "nome": "ERP",
+   "grupo": "Gestão",
+   "termos": [
+    "erp",
+    "sap",
+    "totvs",
+    "protheus",
+    "oracle erp",
+    "netsuite",
+    "bling",
+    "omie"
+   ]
+  },
+  {
+   "id": "financeiro",
+   "nome": "Rotinas financeiras",
+   "grupo": "Finanças",
+   "termos": [
+    "contas a pagar",
+    "contas a receber",
+    "accounts payable",
+    "accounts receivable",
+    "conciliacao bancaria",
+    "bank reconciliation",
+    "fluxo de caixa",
+    "cash flow",
+    "faturamento",
+    "billing",
+    "cobranca",
+    "tesouraria",
+    "treasury",
+    "orcamento",
+    "budget",
+    "fp&a",
+    "controladoria"
+   ]
+  },
+  {
+   "id": "contabil",
+   "nome": "Contabilidade / fiscal",
+   "grupo": "Finanças",
+   "termos": [
+    "contabilidade",
+    "accounting",
+    "fiscal",
+    "tributario",
+    "impostos",
+    "notas fiscais",
+    "nota fiscal",
+    "nf-e",
+    "sped",
+    "icms",
+    "balancete",
+    "dre",
+    "ifrs"
+   ]
+  },
+  {
+   "id": "administrativo",
+   "nome": "Rotinas administrativas",
+   "grupo": "Administração",
+   "termos": [
+    "rotinas administrativas",
+    "administrative",
+    "backoffice",
+    "back office",
+    "arquivo",
+    "controle de documentos",
+    "lancamentos",
+    "cadastro",
+    "cadastros",
+    "registration",
+    "data entry",
+    "digitacao",
+    "agenda",
+    "secretariado",
+    "recepcao"
+   ]
+  },
+  {
+   "id": "operacoes",
+   "nome": "Operações / processos",
+   "grupo": "Administração",
+   "termos": [
+    "operacoes",
+    "operations",
+    "melhoria continua",
+    "continuous improvement",
+    "lean",
+    "six sigma",
+    "kaizen",
+    "bpm",
+    "mapeamento de processos",
+    "process mapping",
+    "pops",
+    "sop"
+   ]
+  },
+  {
+   "id": "logistica",
+   "nome": "Logística / supply chain",
+   "grupo": "Operações",
+   "termos": [
+    "logistica",
+    "logistics",
+    "supply chain",
+    "cadeia de suprimentos",
+    "estoque",
+    "inventory",
+    "armazem",
+    "warehouse",
+    "wms",
+    "transporte",
+    "expedicao",
+    "compras",
+    "procurement",
+    "purchasing"
+   ]
+  },
+  {
+   "id": "rh",
+   "nome": "Recursos humanos",
+   "grupo": "RH",
+   "termos": [
+    "recursos humanos",
+    "human resources",
+    "rh",
+    "hr",
+    "recrutamento",
+    "recruiting",
+    "recruitment",
+    "selecao",
+    "talent acquisition",
+    "departamento pessoal",
+    "folha de pagamento",
+    "payroll",
+    "onboarding de colaboradores"
+   ]
+  },
+  {
+   "id": "gestao_projetos",
+   "nome": "Gestão de projetos",
+   "grupo": "Gestão",
+   "termos": [
+    "gestao de projetos",
+    "project management",
+    "gerenciamento de projetos",
+    "pmo",
+    "pmbok",
+    "cronograma",
+    "stakeholders",
+    "jira",
+    "trello",
+    "asana",
+    "monday",
+    "clickup",
+    "notion"
+   ]
+  },
+  {
+   "id": "agil",
+   "nome": "Métodos ágeis",
+   "grupo": "Gestão",
+   "termos": [
+    "agile",
+    "agil",
+    "scrum",
+    "kanban",
+    "sprint",
+    "sprints",
+    "scrum master"
+   ]
+  },
+  {
+   "id": "produto",
+   "nome": "Gestão de produto",
+   "grupo": "Gestão",
+   "termos": [
+    "product manager",
+    "product owner",
+    "gestao de produto",
+    "product management",
+    "roadmap",
+    "discovery",
+    "backlog",
+    "user stories",
+    "historias de usuario"
+   ]
+  },
+  {
+   "id": "nocode",
+   "nome": "No-code / automação",
+   "grupo": "Ferramentas",
+   "termos": [
+    "no-code",
+    "nocode",
+    "low-code",
+    "low code",
+    "zapier",
+    "make.com",
+    "n8n",
+    "power automate",
+    "power apps",
+    "rpa",
+    "uipath",
+    "apps script",
+    "automacao de processos"
+   ]
+  },
+  {
+   "id": "office",
+   "nome": "Pacote Office / Google Workspace",
+   "grupo": "Ferramentas",
+   "termos": [
+    "pacote office",
+    "microsoft office",
+    "ms office",
+    "word",
+    "powerpoint",
+    "outlook",
+    "google workspace",
+    "g suite"
+   ]
+  },
+  {
+   "id": "juridico",
+   "nome": "Jurídico",
+   "grupo": "Jurídico",
+   "termos": [
+    "direito",
+    "juridico",
+    "contratos",
+    "contracts",
+    "compliance",
+    "oab",
+    "processos judiciais"
+   ]
+  },
+  {
+   "id": "saude",
+   "nome": "Saúde",
+   "grupo": "Saúde",
+   "termos": [
+    "enfermagem",
+    "nursing",
+    "hospital",
+    "clinica",
+    "paciente",
+    "pacientes",
+    "saude",
+    "healthcare"
+   ]
+  },
+  {
+   "id": "educacao",
+   "nome": "Educação / treinamento",
+   "grupo": "Educação",
+   "termos": [
+    "educacao",
+    "education",
+    "ensino",
+    "teaching",
+    "professor",
+    "professora",
+    "instrutor",
+    "instrutora",
+    "e-learning",
+    "pedagogia",
+    "tutoria"
+   ]
+  },
+  {
+   "id": "comunicacao",
+   "nome": "Comunicação",
+   "grupo": "Comportamental",
+   "termos": [
+    "comunicacao",
+    "communication",
+    "oratoria",
+    "apresentacoes",
+    "presentation skills",
+    "escrita",
+    "writing"
+   ]
+  },
+  {
+   "id": "lideranca",
+   "nome": "Liderança",
+   "grupo": "Comportamental",
+   "termos": [
+    "lideranca",
+    "leadership",
+    "gestao de equipes",
+    "people management",
+    "team management",
+    "lideranca de equipe"
+   ]
+  },
+  {
+   "id": "analitico",
+   "nome": "Pensamento analítico",
+   "grupo": "Comportamental",
+   "termos": [
+    "pensamento analitico",
+    "analytical thinking",
+    "analytical skills",
+    "resolucao de problemas",
+    "problem solving",
+    "raciocinio logico"
+   ]
+  },
+  {
+   "id": "ingles",
+   "nome": "Inglês",
+   "grupo": "Idiomas",
+   "termos": [
+    "ingles",
+    "english",
+    "fluent english",
+    "ingles fluente",
+    "ingles avancado",
+    "advanced english",
+    "ingles intermediario",
+    "intermediate english"
+   ]
+  },
+  {
+   "id": "espanhol",
+   "nome": "Espanhol",
+   "grupo": "Idiomas",
+   "termos": [
+    "espanhol",
+    "spanish",
+    "espanol"
+   ]
+  }
+ ]
+}
