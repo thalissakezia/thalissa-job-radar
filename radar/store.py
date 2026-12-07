@@ -1,11 +1,19 @@
 from __future__ import annotations
 
 import json
+import re
 import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
 
 from radar.models import Job
+
+_EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
+
+
+def sem_email(valor):
+    """O histórico é público no repositório: e-mails de recrutadores não entram."""
+    return _EMAIL.sub("[e-mail removido]", valor) if isinstance(valor, str) else valor
 
 
 class HistoryStore:
@@ -136,7 +144,7 @@ class HistoryStore:
             "fingerprint", "job_key", "source", "external_id", "title", "company",
             "location", "url", "posted_at", "first_seen", "last_seen", "score", "label",
         ]
-        payload = {"version": 1, "jobs": [dict(zip(keys, row)) for row in rows]}
+        payload = {"version": 1, "jobs": [{k: sem_email(v) for k, v in zip(keys, row)} for row in rows]}
         self.state_path.write_text(
             json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",

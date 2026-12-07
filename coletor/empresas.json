@@ -1,1 +1,101 @@
-{"nota": "Empresas com página de carreira pública (APIs Greenhouse, Lever ou Ashby) confirmadas pela sondagem.", "empresas": []}
+{
+ "nota": "Empresas com página de carreira pública (APIs Greenhouse, Lever ou Ashby) confirmadas pela sondagem.",
+ "empresas": [
+  {
+   "nome": "Nubank",
+   "ats": "ashby",
+   "slug": "nubank"
+  },
+  {
+   "nome": "QuintoAndar",
+   "ats": "greenhouse",
+   "slug": "quintoandar"
+  },
+  {
+   "nome": "Wildlife Studios",
+   "ats": "greenhouse",
+   "slug": "wildlifestudios"
+  },
+  {
+   "nome": "VTEX",
+   "ats": "greenhouse",
+   "slug": "vtex"
+  },
+  {
+   "nome": "Wellhub",
+   "ats": "greenhouse",
+   "slug": "gympass"
+  },
+  {
+   "nome": "EBANX",
+   "ats": "greenhouse",
+   "slug": "ebanx"
+  },
+  {
+   "nome": "Stone",
+   "ats": "greenhouse",
+   "slug": "stone"
+  },
+  {
+   "nome": "Neon",
+   "ats": "lever",
+   "slug": "neon"
+  },
+  {
+   "nome": "RD Station",
+   "ats": "greenhouse",
+   "slug": "rdstation"
+  },
+  {
+   "nome": "Jusbrasil",
+   "ats": "greenhouse",
+   "slug": "jusbrasil"
+  },
+  {
+   "nome": "CI&T",
+   "ats": "lever",
+   "slug": "ciandt"
+  },
+  {
+   "nome": "Toptal",
+   "ats": "lever",
+   "slug": "toptal"
+  },
+  {
+   "nome": "GitLab",
+   "ats": "greenhouse",
+   "slug": "gitlab"
+  },
+  {
+   "nome": "Canonical",
+   "ats": "greenhouse",
+   "slug": "canonical"
+  },
+  {
+   "nome": "Hostinger",
+   "ats": "ashby",
+   "slug": "hostinger"
+  },
+  {
+   "nome": "Arco Educação",
+   "ats": "greenhouse",
+   "slug": "arcoeducacao"
+  },
+  {
+   "nome": "Agibank",
+   "ats": "greenhouse",
+   "slug": "agibank"
+  },
+  {
+   "nome": "Swile",
+   "ats": "lever",
+   "slug": "swile"
+  },
+  {
+   "nome": "Flash",
+   "ats": "lever",
+   "slug": "flashapp"
+  }
+ ],
+ "sondado_em": "2026-12-07"
+}

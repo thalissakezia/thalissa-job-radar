@@ -7,7 +7,7 @@ from pathlib import Path
 from radar.curriculum import evaluate_curriculum_fit, load_profiles
 from radar.scoring import evaluate
 from radar.sources import collect_all
-from radar.store import HistoryStore
+from radar.store import HistoryStore, sem_email
 
 ROOT = Path(__file__).resolve().parent
 
@@ -206,7 +206,7 @@ def main() -> None:
 
     latest_path = ROOT / "reports/latest.md"
     latest_path.parent.mkdir(parents=True, exist_ok=True)
-    latest_path.write_text("\n".join(lines), encoding="utf-8")
+    latest_path.write_text(sem_email("\n".join(lines)), encoding="utf-8")
 
     current_lines = [
         "# Thalissa Job Radar — vagas atuais compatíveis",
@@ -221,7 +221,7 @@ def main() -> None:
         "",
     ]
     (ROOT / "reports/current_matches.md").write_text(
-        "\n".join(current_lines),
+        sem_email("\n".join(current_lines)),
         encoding="utf-8",
     )
 

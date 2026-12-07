@@ -56,5 +56,6 @@ jobs:
             echo "Sem mudanças para salvar."
           else
             git commit -m "chore: atualizar radar de vagas"
+            git pull --rebase origin main
             git push
           fi

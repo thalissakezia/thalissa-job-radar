@@ -1,1 +1,180 @@
-<!DOCTYPE html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=painel/"><title>Job Radar</title><a href="painel/">Abrir o painel</a>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Radar · vagas recentes compatíveis com o seu perfil</title>
+<meta name="description" content="Envie seu currículo em PDF e o link do seu GitHub. O Job Radar compara seu perfil com vagas recentes e mostra a porcentagem de compatibilidade de cada uma. Tudo acontece no seu navegador.">
+<meta name="theme-color" content="#080B0D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23080B0D'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%2348F0C1' stroke-width='2'/%3E%3Cpath d='M16 16 L25 10' stroke='%2348F0C1' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="vendor/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="pular" href="#busca">Pular para a busca</a>
+<header class="topo">
+  <a class="logo" href="./" aria-label="Job Radar, início">
+    <svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16 16 L25 10" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+    JOB<span>//</span>RADAR
+  </a>
+  <nav>
+    <a href="#como-funciona">Como funciona</a>
+    <a href="https://github.com/thalissakezia/thalissa-job-radar">Código</a>
+  </nav>
+</header>
+
+<main>
+  <section class="abertura">
+    <p class="rotulo">Buscador de vagas · gratuito · sem cadastro</p>
+    <h1>Vagas recentes que combinam com o <em>seu</em> perfil.</h1>
+    <p class="lead">Envie seu currículo, informe seu GitHub e, se quiser, o seu LinkedIn. O radar compara o seu perfil com <b id="n-vagas">centenas de</b> vagas publicadas nos últimos 30 dias e mostra a porcentagem de compatibilidade de cada uma.</p>
+    <p class="privacidade"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      Seu currículo é lido dentro do seu navegador. Ele não é enviado nem guardado em lugar nenhum.</p>
+  </section>
+
+  <form id="busca" class="busca" novalidate>
+    <fieldset class="passo">
+      <legend><span class="num">01</span> Currículo <small>PDF</small></legend>
+      <label class="soltar" id="soltar-cv">
+        <input type="file" id="cv" accept="application/pdf,.pdf">
+        <span class="soltar-txt"><b>Escolha o PDF</b> ou arraste aqui</span>
+        <span class="soltar-info" id="cv-info">PDF com texto selecionável, até 10 MB</span>
+      </label>
+      <details class="colar">
+        <summary>Prefere colar o texto do currículo?</summary>
+        <textarea id="cv-texto" rows="6" placeholder="Cole aqui o conteúdo do seu currículo"></textarea>
+      </details>
+    </fieldset>
+
+    <fieldset class="passo">
+      <legend><span class="num">02</span> GitHub <small>opcional</small></legend>
+      <label for="gh" class="campo-rotulo">Link do perfil ou nome de usuário</label>
+      <input id="gh" type="text" inputmode="url" autocomplete="off" spellcheck="false" placeholder="github.com/seu-usuario">
+      <p class="ajuda" id="gh-info">Lemos seus repositórios públicos (linguagens, tópicos e descrições) pela API pública do GitHub.</p>
+    </fieldset>
+
+    <fieldset class="passo">
+      <legend><span class="num">03</span> LinkedIn <small>opcional</small></legend>
+      <label for="li" class="campo-rotulo">Link do perfil</label>
+      <input id="li" type="text" inputmode="url" autocomplete="off" spellcheck="false" placeholder="linkedin.com/in/seu-perfil">
+      <p class="ajuda">O LinkedIn não permite que outros sites leiam perfis automaticamente. Para usar seus dados de lá, envie o PDF do perfil (no LinkedIn: <b>Recursos</b> ou <b>Mais</b> → <b>Salvar como PDF</b>) ou cole o texto do “Sobre”, “Experiência” e “Competências”.</p>
+      <label class="soltar compacto" id="soltar-li">
+        <input type="file" id="li-pdf" accept="application/pdf,.pdf">
+        <span class="soltar-txt"><b>PDF do LinkedIn</b></span>
+        <span class="soltar-info" id="li-info">opcional</span>
+      </label>
+      <details class="colar">
+        <summary>Colar texto do LinkedIn</summary>
+        <textarea id="li-texto" rows="5" placeholder="Sobre, Experiência, Competências…"></textarea>
+      </details>
+    </fieldset>
+
+    <fieldset class="passo prefs">
+      <legend><span class="num">04</span> Preferências</legend>
+      <div class="grade">
+        <label class="largo">Cargos que você procura <small>separe por vírgula</small>
+          <input id="cargos" type="text" placeholder="ex.: analista de dados, assistente de BI">
+        </label>
+        <label>Nível
+          <select id="nivel">
+            <option value="">Qualquer</option>
+            <option value="estagio">Estágio / trainee</option>
+            <option value="junior">Júnior</option>
+            <option value="pleno">Pleno</option>
+            <option value="senior">Sênior</option>
+          </select>
+        </label>
+        <label>Modalidade
+          <select id="modalidade">
+            <option value="">Todas</option>
+            <option value="remoto">Remoto</option>
+            <option value="hibrido">Híbrido</option>
+            <option value="presencial">Presencial</option>
+          </select>
+        </label>
+        <label>Publicadas há
+          <select id="dias">
+            <option value="3">até 3 dias</option>
+            <option value="7">até 7 dias</option>
+            <option value="14" selected>até 14 dias</option>
+            <option value="30">até 30 dias</option>
+          </select>
+        </label>
+      </div>
+    </fieldset>
+
+    <div class="acoes">
+      <button type="submit" id="buscar" class="botao">Buscar vagas compatíveis</button>
+      <p class="estado" id="estado" role="status" aria-live="polite"></p>
+    </div>
+  </form>
+
+  <section id="resultado" class="resultado" hidden>
+    <div class="perfil cartao">
+      <div class="perfil-topo">
+        <h2>O que o radar leu do seu perfil</h2>
+        <p class="sub">Clique numa competência para tirá-la da conta. Faltou alguma? Adicione abaixo.</p>
+      </div>
+      <div id="perfil-fontes" class="perfil-fontes"></div>
+      <div id="chips-perfil" class="chips"></div>
+      <div class="adicionar">
+        <input id="add-comp" list="lista-comp" placeholder="Adicionar competência (ex.: Power BI)">
+        <datalist id="lista-comp"></datalist>
+        <button type="button" id="add-btn" class="botao secundario">Adicionar</button>
+      </div>
+    </div>
+
+    <div class="lista-topo">
+      <h2 id="titulo-lista">Vagas mais compatíveis</h2>
+      <div class="filtros">
+        <label>Mínimo <output id="min-out">40%</output>
+          <input id="min" type="range" min="0" max="90" step="5" value="40"></label>
+        <label class="busca-txt"><span class="vh">Filtrar por palavra</span>
+          <input id="filtro" type="search" placeholder="Filtrar por palavra"></label>
+      </div>
+    </div>
+    <ol id="vagas" class="vagas"></ol>
+    <button type="button" id="mais" class="botao secundario" hidden>Mostrar mais vagas</button>
+  </section>
+
+  <section id="como-funciona" class="como cartao">
+    <h2>Como a porcentagem é calculada</h2>
+    <ol class="etapas">
+      <li><b>Competências</b><span>Mais da metade da nota: quantas competências pedidas na vaga aparecem no seu perfil (ex.: SQL, Power BI, atendimento, inglês). Idiomas e comportamentais pesam menos.</span></li>
+      <li><b>Texto</b><span>Semelhança entre as palavras do seu perfil e da vaga (TF-IDF), com tradução de termos comuns entre português e inglês.</span></li>
+      <li><b>Cargo</b><span>Se você informar os cargos que procura, o título da vaga também conta.</span></li>
+      <li><b>Nível</b><span>Se você escolher um nível, vagas de nível diferente perdem pontos.</span></li>
+    </ol>
+    <p class="nota">É uma estimativa feita por regras, sem IA paga e sem enviar seus dados a ninguém. Quando a vaga traz pouca descrição, a nota é limitada a 70% e a confiança aparece como baixa. Leia sempre a vaga completa antes de se candidatar.</p>
+
+    <h2 class="h-fontes">De onde vêm as vagas</h2>
+    <ul class="fontes" id="fontes"></ul>
+    <p class="nota">Usamos só fontes com API pública para exibir vagas, citando a origem e levando você ao anúncio original. Gupy, LinkedIn Vagas e Indeed não oferecem acesso público desse tipo, por isso não entram. As vagas são atualizadas duas vezes por dia.</p>
+
+    <h2 class="h-fontes">Seus dados</h2>
+    <p class="nota">O PDF é lido pelo seu navegador com a biblioteca PDF.js e o texto fica só na memória desta aba. Nada é salvo em servidor, cookie ou armazenamento local; ao fechar ou recarregar a página, tudo some. A única consulta externa com algo que você digitou é ao GitHub (api.github.com), com o nome de usuário informado, para ler os repositórios públicos. Este site não usa cookies nem ferramentas de análise de visitas.</p>
+  </section>
+</main>
+
+<footer class="rodape">
+  <span>Feito por <a href="https://thalissakezia.github.io/portfolio/">Thalissa Kezia</a></span>
+  <span><a href="painel/">Radar pessoal da autora</a> · <a href="https://github.com/thalissakezia/thalissa-job-radar/blob/main/THIRD_PARTY.md">Fontes e licenças</a></span>
+</footer>
+
+<template id="tpl-vaga">
+  <li class="vaga">
+    <div class="medidor" aria-hidden="true"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" class="trilho"/><circle cx="22" cy="22" r="19" class="arco"/></svg><span class="pct"></span></div>
+    <div class="vaga-corpo">
+      <h3><a class="vaga-link" target="_blank" rel="noopener noreferrer"></a></h3>
+      <p class="vaga-meta"></p>
+      <p class="vaga-resumo"></p>
+      <div class="chips atende"></div>
+      <div class="chips falta"></div>
+      <p class="vaga-rodape"></p>
+    </div>
+  </li>
+</template>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
