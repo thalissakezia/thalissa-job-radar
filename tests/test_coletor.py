@@ -23,6 +23,13 @@ class TextoTest(unittest.TestCase):
             self.assertIn(cid, comp)
         self.assertNotIn("python", comp)
 
+    def test_termos_curtos_nao_viram_genericos(self):
+        comp = competencias("Trabalho em home office com foco em machine learning e outra language", self.lexico)
+        self.assertNotIn("windows", comp)
+        self.assertNotIn("rlang", comp)
+        self.assertNotIn("educacao", comp)
+        self.assertIn("rlang", competencias("Análises em linguagem R e Excel", self.lexico))
+
     def test_termos_usam_sinonimos(self):
         k = termos_ponderados("Analista de Dados", "relatórios e indicadores", self.lexico)
         self.assertEqual(k["analyst"], 3)

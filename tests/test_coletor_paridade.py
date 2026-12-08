@@ -17,6 +17,7 @@ AMOSTRAS = [
     "Atendimento ao cliente via Zendesk — suporte N1, nível 2…",
     "Desenvolvedor(a) Front-end React/Next.js + TypeScript",
     "fp&a; no-code n8n make.com; Ação façade naïve",
+    "Office 365, linguagem R, teste A/B e e-learning; home office",
 ]
 
 SCRIPT = """

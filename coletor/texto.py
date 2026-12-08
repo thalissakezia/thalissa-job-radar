@@ -22,7 +22,7 @@ def carregar_lexico(path: Path = LEXICO_PATH) -> dict:
     lexico = json.loads(path.read_text(encoding="utf-8"))
     lexico["_stop"] = set(lexico["stopwords"])
     lexico["_comp"] = [
-        (c["id"], [" " + " ".join(tokens(t)) + " " for t in c["termos"] if tokens(t)])
+        (c["id"], [" " + " ".join(tokens_brutos(t)) + " " for t in c["termos"] if tokens_brutos(t)])
         for c in lexico["competencias"]
     ]
     return lexico
@@ -46,6 +46,11 @@ def tokens(texto: str) -> list[str]:
     return saida
 
 
+def tokens_brutos(texto: str) -> list[str]:
+    """Para achar competências: mantém tokens curtos e números (ex.: "r", "365")."""
+    return [t for t in (tok.rstrip(".") for tok in normalizar(texto).split()) if t]
+
+
 def termos_ponderados(titulo: str, corpo: str, lexico: dict, limite: int = 40) -> dict[str, int]:
     stop = lexico["_stop"]
     sin = lexico["sinonimos"]
@@ -61,7 +66,7 @@ def termos_ponderados(titulo: str, corpo: str, lexico: dict, limite: int = 40) -
 
 
 def competencias(texto: str, lexico: dict) -> list[str]:
-    alvo = " " + " ".join(tokens(texto)) + " "
+    alvo = " " + " ".join(tokens_brutos(texto)) + " "
     return [cid for cid, termos in lexico["_comp"] if any(t in alvo for t in termos)]
 
 

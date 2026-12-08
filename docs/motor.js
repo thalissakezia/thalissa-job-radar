@@ -21,18 +21,23 @@ export function tokens(texto) {
   return saida;
 }
 
+// Para achar competências: mantém tokens curtos e números (ex.: "r", "365").
+export function tokensBrutos(texto) {
+  return normalizar(texto).split(/\s+/).map(t => t.replace(/\.+$/, '')).filter(Boolean);
+}
+
 export function prepararLexico(lexico) {
   const stop = new Set(lexico.stopwords);
   const comp = lexico.competencias.map(c => ({
     ...c,
-    alvos: c.termos.map(t => tokens(t)).filter(t => t.length).map(t => ' ' + t.join(' ') + ' '),
+    alvos: c.termos.map(t => tokensBrutos(t)).filter(t => t.length).map(t => ' ' + t.join(' ') + ' '),
   }));
   const porId = Object.fromEntries(comp.map(c => [c.id, c]));
   return { stop, sin: lexico.sinonimos, comp, porId };
 }
 
 export function competencias(texto, lex) {
-  const alvo = ' ' + tokens(texto).join(' ') + ' ';
+  const alvo = ' ' + tokensBrutos(texto).join(' ') + ' ';
   return lex.comp.filter(c => c.alvos.some(a => alvo.includes(a))).map(c => c.id);
 }
 
