@@ -1012,8 +1012,6 @@
     "information security",
     "cybersecurity",
     "ciberseguranca",
-    "lgpd",
-    "gdpr",
     "iso 27001",
     "pentest"
    ]
@@ -1371,9 +1369,7 @@
     "armazem",
     "warehouse",
     "wms",
-    "transporte",
     "expedicao",
-    "compras",
     "procurement",
     "purchasing"
    ]
@@ -1476,9 +1472,7 @@
     "pacote office",
     "microsoft office",
     "ms office",
-    "word",
     "powerpoint",
-    "outlook",
     "google workspace",
     "g suite"
    ]
@@ -1488,10 +1482,7 @@
    "nome": "Jurídico",
    "grupo": "Jurídico",
    "termos": [
-    "direito",
     "juridico",
-    "contratos",
-    "contracts",
     "compliance",
     "oab",
     "processos judiciais"
@@ -1505,10 +1496,6 @@
     "enfermagem",
     "nursing",
     "hospital",
-    "clinica",
-    "paciente",
-    "pacientes",
-    "saude",
     "healthcare"
    ]
   },
@@ -1517,12 +1504,7 @@
    "nome": "Educação / treinamento",
    "grupo": "Educação",
    "termos": [
-    "educacao",
-    "education",
-    "ensino",
     "teaching",
-    "professor",
-    "professora",
     "instrutor",
     "instrutora",
     "e-learning",

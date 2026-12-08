@@ -151,3 +151,4 @@ input[type=range] { accent-color: var(--sinal); width: 140px; }
   .adicionar { flex-direction: column; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+.chips-rotulo { font: 400 11.5px var(--mono); color: var(--texto-2); align-self: center; min-width: 84px; }

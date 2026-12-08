@@ -5,7 +5,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "coletor"))
 
 from texto import carregar_lexico, competencias, sem_dados_pessoais, termos_ponderados, tokens  # noqa: E402
-from coletar_vagas import compactar, modalidade, nivel  # noqa: E402
+from coletar_vagas import compactar, modalidade, nivel, sem_secoes_genericas  # noqa: E402
 
 
 class TextoTest(unittest.TestCase):
@@ -41,6 +41,13 @@ class TextoTest(unittest.TestCase):
         self.assertEqual(nivel("Analista de Dados Jr"), "junior")
         self.assertEqual(modalidade("São Paulo - Híbrido"), "hibrido")
         self.assertEqual(modalidade("Remote - Brazil"), "remoto")
+
+    def test_ignora_beneficios(self):
+        texto = "Sobre a vaga\nAnalisar dados com SQL\nBenefícios\nPlano de saúde\nVale-transporte\nRequisitos\nPower BI"
+        limpo = sem_secoes_genericas(texto)
+        self.assertIn("SQL", limpo)
+        self.assertIn("Power BI", limpo)
+        self.assertNotIn("saúde", limpo)
 
     def test_compactar_descarta_sem_link(self):
         self.assertIsNone(compactar({"id": "x", "titulo": "Analista", "url": ""}, "Teste", self.lexico))

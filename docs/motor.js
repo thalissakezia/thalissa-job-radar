@@ -78,6 +78,10 @@ function cosseno(perfil, k, idf) {
   return norma ? dot / (perfil.norma * Math.sqrt(norma)) : 0;
 }
 
+const CARGO_GENERICO = new Set(['analyst', 'assistant', 'developer', 'engineer', 'specialist', 'especialista', 'manager',
+  'coordinator', 'lead', 'intern', 'trainee', 'junior', 'mid', 'senior', 'pessoa', 'consultant', 'consultor', 'consultora',
+  'tecnico', 'tecnica', 'technician', 'agente', 'agent', 'representative', 'representante', 'operador', 'operadora']);
+
 // Peso de cada competência na vaga: idiomas e comportamentais contam metade.
 const PESO_GRUPO = { Comportamental: 0.5, Idiomas: 0.6, Ferramentas: 0.8 };
 
@@ -131,13 +135,16 @@ export function pontuar(perfil, vaga, lex, idf) {
     total += w;
     if (perfil.comp.has(id)) { atendido += w; atendidas.push(id); } else lacunas.push(id);
   }
-  const cobertura = total ? atendido / total : null;
+  // Vagas costumam listar muitas competências; atender as principais já conta bastante.
+  const cobertura = total ? Math.min(1, atendido / Math.min(total, 2 + 0.5 * total)) : null;
   const texto = Math.min(1, cosseno(perfil.vetor, vaga.k || {}, idf) / 0.3);
 
   let titulo = null;
   if (perfil.cargos.length) {
     const tit = new Set(termos(vaga.t, lex).keys());
-    titulo = Math.max(...perfil.cargos.map(c => c.filter(t => tit.has(t)).length / c.length));
+    // A área (ex.: "dados") pesa mais que o tipo de cargo (ex.: "analista").
+    const w = t => (CARGO_GENERICO.has(t) ? 0.25 : 1);
+    titulo = Math.max(...perfil.cargos.map(c => c.filter(t => tit.has(t)).reduce((a, t) => a + w(t), 0) / c.reduce((a, t) => a + w(t), 0)));
   }
 
   const partes = [];

@@ -174,13 +174,16 @@ def fonte_jobicy() -> Iterable[dict]:
 
 
 def fonte_himalayas(paginas: int = 12) -> Iterable[dict]:
-    cursor = None
-    for _ in range(paginas):
-        params = {"country": "BR", "limit": 20}
-        if cursor:
-            params["cursor"] = cursor
-        dados = http_json("https://himalayas.app/jobs/api/search", params)
+    vistos = set()
+    for pagina in range(1, paginas + 1):
+        dados = http_json("https://himalayas.app/jobs/api/search", {"country": "BR", "sort": "recent", "page": pagina})
+        novos = 0
         for j in dados.get("jobs", []):
+            chave = j.get("guid") or j.get("applicationLink")
+            if chave in vistos:
+                continue
+            vistos.add(chave)
+            novos += 1
             restr = j.get("locationRestrictions") or []
             local = ", ".join(r if isinstance(r, str) else str(r.get("name", "")) for r in restr) or "Remoto (mundo todo)"
             yield {
@@ -195,8 +198,7 @@ def fonte_himalayas(paginas: int = 12) -> Iterable[dict]:
                 "extra": " ".join(j.get("categories") or []) if isinstance(j.get("categories"), list) else "",
                 "nivel_fonte": " ".join(j.get("seniority") or []) if isinstance(j.get("seniority"), list) else j.get("seniority"),
             }
-        cursor = dados.get("nextCursor")
-        if not cursor:
+        if not novos:
             break
         time.sleep(1.5)
 
@@ -222,9 +224,9 @@ def ats_lever(slug: str, nome: str) -> Iterable[dict]:
     for j in dados if isinstance(dados, list) else []:
         cat = j.get("categories") or {}
         local = cat.get("location") or ", ".join(cat.get("allLocations") or [])
-        corpo = (j.get("descriptionPlain") or "") + "\n" + "\n".join(
+        corpo = (j.get("descriptionPlain") or html_para_texto(j.get("description") or "")) + "\n" + "\n".join(
             (l.get("text") or "") + "\n" + html_para_texto(l.get("content") or "") for l in j.get("lists") or []
-        )
+        ) + "\n" + (j.get("additionalPlain") or html_para_texto(j.get("additional") or ""))
         yield {
             "id": f"lever-{slug}-{j.get('id')}",
             "titulo": j.get("text"),
@@ -288,13 +290,40 @@ def fonte_empresas() -> tuple[list[dict], list[dict]]:
 
 # ---------- montagem ----------
 
+_TITULO_BENEFICIOS = re.compile(
+    r"^\W*(beneficios|benefits|perks|o que oferecemos|what we offer|nossos beneficios|vantagens|"
+    r"sobre (a empresa|nos|o grupo|a companhia|nossa empresa)|about (us|the company)|quem somos|who we are)\b"
+)
+_TITULO_REQUISITOS = re.compile(
+    r"^\W*(requisitos|requirements|qualifica|o que (buscamos|esperamos|voce)|what (you|we)|"
+    r"responsabilidades|responsibilities|atividades|sua rotina|voce vai|you will|diferenciais|nice to have)"
+)
+
+
+def sem_secoes_genericas(texto: str) -> str:
+    """Tira benefícios e 'sobre a empresa', que confundem as competências (ex.: plano de saúde)."""
+    saida, pulando = [], False
+    for linha in texto.split("\n"):
+        n = normalizar(linha)
+        curta = len(n) < 60
+        if curta and _TITULO_BENEFICIOS.match(n):
+            pulando = True
+            continue
+        if curta and _TITULO_REQUISITOS.match(n):
+            pulando = False
+        if not pulando:
+            saida.append(linha)
+    return "\n".join(saida)
+
+
 def compactar(v: dict, fonte: str, lexico: dict) -> dict | None:
-    titulo = (v.get("titulo") or "").strip()
+    titulo = re.sub(r"^\[\s*job\s*-\s*\d+\s*\]\s*", "", (v.get("titulo") or "").strip(), flags=re.I)
     url = (v.get("url") or "").strip()
     if not titulo or not url.startswith("http"):
         return None
     corpo = sem_dados_pessoais(html_para_texto(v.get("html") or ""))
-    texto_comp = f"{titulo}\n{v.get('extra', '')}\n{corpo}"
+    essencial = sem_secoes_genericas(corpo)
+    texto_comp = f"{titulo}\n{v.get('extra', '')}\n{essencial}"
     resumo = re.sub(r"\s+", " ", corpo)[:280].strip()
     nv = nivel(titulo)
     if nv == "nao_informado" and v.get("nivel_fonte"):
@@ -311,7 +340,7 @@ def compactar(v: dict, fonte: str, lexico: dict) -> dict | None:
         "d": (v.get("data") or "")[:10],
         "r": resumo,
         "c": competencias(texto_comp, lexico),
-        "k": termos_ponderados(titulo, f"{v.get('extra', '')} {corpo}", lexico),
+        "k": termos_ponderados(titulo, f"{v.get('extra', '')} {essencial}", lexico),
         "q": "baixa" if len(corpo) < 400 else "ok",
     }
 

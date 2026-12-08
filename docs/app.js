@@ -95,7 +95,12 @@ function usuarioGithub(valor) {
 }
 
 async function lerGithub(usuario) {
-  const r = await fetch(`https://api.github.com/users/${encodeURIComponent(usuario)}/repos?per_page=100&sort=pushed&type=owner`, { headers: { Accept: 'application/vnd.github+json' } });
+  let r;
+  try {
+    r = await fetch(`https://api.github.com/users/${encodeURIComponent(usuario)}/repos?per_page=100&sort=pushed&type=owner`, { headers: { Accept: 'application/vnd.github+json' } });
+  } catch {
+    throw new Error('Não consegui falar com o GitHub agora (rede ou bloqueador). Siga sem ele ou tente de novo.');
+  }
   if (r.status === 404) throw new Error('Não encontrei esse usuário no GitHub.');
   if (r.status === 403 || r.status === 429) throw new Error('O GitHub limitou as consultas deste navegador por agora (limite de 60 por hora). Tente mais tarde ou siga sem o GitHub.');
   if (!r.ok) throw new Error('O GitHub não respondeu agora.');
@@ -145,6 +150,7 @@ $('busca').addEventListener('submit', async ev => {
         $('gh-info').textContent = e.message;
       }
     }
+    if (!textosPerfil().length) { erro('Não consegui ler o GitHub e não há currículo nem texto do LinkedIn. Envie o currículo em PDF ou cole um texto para continuar.'); return; }
     estado.extras.clear(); estado.removidas.clear();
     msg.textContent = `Comparando com ${estado.dados.vagas.length.toLocaleString('pt-BR')} vagas…`;
     await new Promise(r => setTimeout(r, 20));
@@ -251,7 +257,7 @@ function desenhar(reiniciar) {
   const ol = $('vagas');
   if (reiniciar) { ol.innerHTML = ''; estado.mostrando = 0; }
   $('titulo-lista').textContent = lista.length
-    ? `${lista.length.toLocaleString('pt-BR')} vagas compatíveis de ${estado.analisadas.toLocaleString('pt-BR')} analisadas`
+    ? `${lista.length.toLocaleString('pt-BR')} ${lista.length === 1 ? 'vaga compatível' : 'vagas compatíveis'} de ${estado.analisadas.toLocaleString('pt-BR')} analisadas`
     : 'Nenhuma vaga acima do mínimo';
   if (!lista.length) {
     ol.innerHTML = '<li class="vazio">Nenhuma vaga com essa compatibilidade. Baixe o mínimo, aumente o período ou adicione competências ao seu perfil.</li>';
@@ -272,8 +278,8 @@ function desenhar(reiniciar) {
     const meta = [v.e && `<b>${esc(v.e)}</b>`, esc(NOMES_MOD[v.m] || ''), v.l && esc(v.l), NOMES_NIVEL[v.n] && esc(NOMES_NIVEL[v.n]), quandoTexto(v.d)].filter(Boolean);
     li.querySelector('.vaga-meta').innerHTML = meta.join(' · ');
     li.querySelector('.vaga-resumo').textContent = v.r;
-    li.querySelector('.atende').innerHTML = s.atendidas.map(id => `<span class="chip sim">${esc(lex.porId[id].nome)}</span>`).join('');
-    li.querySelector('.falta').innerHTML = s.lacunas.length ? s.lacunas.map(id => `<span class="chip nao" title="Pedido na vaga e não encontrado no seu perfil">${esc(lex.porId[id].nome)}</span>`).join('') : '';
+    li.querySelector('.atende').innerHTML = s.atendidas.length ? '<span class="chips-rotulo">Você tem</span>' + s.atendidas.map(id => `<span class="chip sim">${esc(lex.porId[id].nome)}</span>`).join('') : '';
+    li.querySelector('.falta').innerHTML = s.lacunas.length ? '<span class="chips-rotulo">A vaga pede</span>' + s.lacunas.map(id => `<span class="chip nao" title="Pedido na vaga e não encontrado no seu perfil">${esc(lex.porId[id].nome)}</span>`).join('') : '';
     const fonte = v.f === 'Carreiras' ? 'página de carreiras da empresa' : v.f;
     li.querySelector('.vaga-rodape').textContent = `confiança ${s.confianca} · via ${fonte}`;
     frag.appendChild(li);
