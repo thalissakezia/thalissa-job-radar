@@ -141,7 +141,9 @@ export function pontuar(perfil, vaga, lex, idf) {
     if (perfil.comp.has(id)) { atendido += w; atendidas.push(id); } else lacunas.push(id);
   }
   // Vagas costumam listar muitas competências; atender as principais já conta bastante.
-  const cobertura = total ? Math.min(1, atendido / Math.min(total, 2 + 0.5 * total)) : null;
+  // Com poucas competências identificadas, a cobertura é puxada para 30% (suavização),
+  // para uma vaga com 1 requisito atendido não virar 100%.
+  const cobertura = total ? Math.min(1, (atendido + 0.6) / (Math.min(total, 2 + 0.5 * total) + 2)) : null;
   const texto = Math.min(1, cosseno(perfil.vetor, vaga.k || {}, idf) / 0.3);
 
   let titulo = null;
@@ -167,7 +169,7 @@ export function pontuar(perfil, vaga, lex, idf) {
 
   // Pouca informação na vaga: a nota fica limitada e a confiança é baixa.
   let confianca = 'alta';
-  if (vaga.q === 'baixa' || req.length < 2) { confianca = 'baixa'; nota = Math.min(nota, 0.7); }
+  if (vaga.q === 'baixa' || req.length < 2) { confianca = 'baixa'; nota = Math.min(nota, 0.6); }
   else if (req.length < 4) confianca = 'média';
 
   return {
