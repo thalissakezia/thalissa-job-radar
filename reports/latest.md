@@ -1,20 +1,33 @@
 # Thalissa Job Radar — novidades
 
-Executado em **2026-12-08 01:38 UTC**.
+Executado em **2026-12-08 22:17 UTC**.
 
-- Vagas únicas coletadas nesta execução: **263**
-- Vagas nunca vistas antes: **3**
-- Novas vagas descartadas por regra objetiva: **3**
-- Novas vagas para revisar/candidatar: **0**
+- Vagas únicas coletadas nesta execução: **336**
+- Vagas nunca vistas antes: **187**
+- Novas vagas descartadas por regra objetiva: **175**
+- Novas vagas para revisar/candidatar: **12**
 
 ## Novas vagas
 
-Nenhuma vaga atingiu os filtros nesta execução.
+| Compatibilidade | Recomendação | Currículo | Empresa | Vaga | Data | Local | Salário | Candidatura | Fonte | Análise |
+|---:|---|---|---|---|---|---|---|---|---|---|
+| 99% (alta) | VALE CANDIDATAR | Administrativo / Operações | Aegea Saneamento | [Assistente Administrativo (Exclusiva PCD)](https://aegea.gupy.io/job/eyJqb2JJZCI6MTMwMDQ5MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | 2026-12-08T16:53:12.932Z | Rio de Janeiro, Rio de Janeiro | não informada | Normal · [Aplicar](https://aegea.gupy.io/job/eyJqb2JJZCI6MTMwMDQ5MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | gupy | Atende: cargo: assistente administrativo; competências: excel, documentos, relatórios, planilhas, indicadores, sistemas; experiência transferível: rotinas administrativas, apoio operacional, conferência |
+| 85% (alta) | VALE CANDIDATAR | Administrativo / Operações | GPA | [Aprendiz Assistente Administrativo (588476)](https://estagiarioseaprendizesgpa.gupy.io/job/eyJqb2JJZCI6MTI5NzA3NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | 2026-12-08T13:07:44.209Z | Rio de Janeiro, Rio de Janeiro | não informada | Normal · [Aplicar](https://estagiarioseaprendizesgpa.gupy.io/job/eyJqb2JJZCI6MTI5NzA3NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | gupy | Atende: cargo: assistente administrativo; competências: excel, documentos, atendimento; formação superior disponível |
+| 83% (alta) | VALE CANDIDATAR | Administrativo / Operações | Vem ser CASSI | [AUXILIAR ADMINISTRATIVO (INCLUSIVA PARA PESSOAS COM DEFICIÊNCIA) - RJ](https://br.indeed.com/viewjob?jk=6f26044c9dce3bfc) | 2026-12-08 | Rio de Janeiro, RJ, BR | não informada | Link direto · [Aplicar](https://cassi.gupy.io/job/eyJqb2JJZCI6MTI5ODg3ODMsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed) | jobspy/indeed | Atende: cargo: auxiliar administrativo; competências: excel, documentos, planilhas, contratos, atendimento; formação superior compatível / Possíveis lacunas: Salesforce |
+| 74% (alta) | PODE VALER | Suporte / Atendimento | ANIMA EDUCAÇÃO | [Analista de Atendimento I](https://br.indeed.com/viewjob?jk=b18683da794cfc35) | 2026-12-07 | Belo Horizonte, MG, BR | não informada | Link direto · [Aplicar](https://animaeducacao.pandape.com.br/Detail/4009727?ov=5&xtor=AL-366332663&source=Indeed&utm_source=indeed&utm_medium=referral&utm_campaign=feed&utm_term=organic&utm_content=ats) | jobspy/indeed | Atende: cargo: atendimento; competências: atendimento, sistemas, excel; formação superior compatível / Possíveis lacunas: Salesforce |
+| 70% (baixa) | REVISAR DESCRIÇÃO | Administrativo / Operações | Águas do Rio | [Assistente Administrativo (Exclusiva PCD)](https://www.linkedin.com/jobs/view/4499026390) | 2026-12-08 | Rio de Janeiro, Rio de Janeiro, Brazil | não informada | Normal · [Aplicar](https://www.linkedin.com/jobs/view/4499026390) | jobspy/linkedin | Atende: cargo: assistente administrativo; formação superior disponível; nível de entrada/júnior |
+| 67% (alta) | PODE VALER | Administrativo / Operações | Caderno Nacional | [Profissional de Backoffice - Diversos benefícios - (Costa Rica)](https://br.indeed.com/viewjob?jk=a41aab76b754a34a) | 2026-12-08 | Rio de Janeiro, RJ, BR | R$ 1.750,00/mês | Link direto · [Aplicar](https://cadernonacional.com.br/vagas/profissional-de-backoffice/87243738?source=Indeed) | jobspy/indeed | Atende: cargo: backoffice; competências: excel, atendimento; formação superior disponível |
+| 66% (alta) | PODE VALER | Administrativo / Operações | McDonald's | [ASSISTENTE ADMINISTRATIVO(A) ( CENTRO - NILOPOLIS/RJ)](https://br.indeed.com/viewjob?jk=a71a06092b8c1d5a) | 2026-12-07 | Nilópolis, RJ, BR | não informada | Link direto · [Aplicar](https://restaurantemc.gupy.io/job/eyJqb2JJZCI6MTI5OTY5NDksInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed) | jobspy/indeed | Atende: cargo: assistente administrativo; competências: excel; formação superior disponível |
+| 61% (alta) | REVISAR | Suporte / Atendimento | Jobbol | [ANALISTA DE SUPORTE N2 (Resolve Tecnologias)](https://br.indeed.com/viewjob?jk=27dacf1199ee7e53) | 2026-12-07 | Rio de Janeiro, RJ, BR | não informada | Link direto · [Aplicar](https://www.jobbol.com.br/vaga/224630-analista-de-suporte-n2?cidade=3243) | jobspy/indeed | Atende: cargo: suporte; competências: atendimento, sistemas; formação superior disponível / Possíveis lacunas: redes/TCP-IP |
+| 60% (baixa) | REVISAR DESCRIÇÃO | BI / Dados | Tata Consultancy Services | [Engenheiro \| Processos e Business Intelligence](https://www.linkedin.com/jobs/view/4500037825) | 2026-12-08 | Rio de Janeiro, Brazil | não informada | Easy Apply · [Aplicar](https://www.linkedin.com/jobs/view/4500037825) | jobspy/linkedin | Atende: cargo: business intelligence; formação superior disponível |
+| 60% (alta) | REVISAR | Administrativo / Operações | Armco Staco SA Industria Metalúrgica | [Assistente Administrativo Logística](https://br.indeed.com/viewjob?jk=fad128cd29ac0471) | 2026-12-08 | Rio de Janeiro, RJ, BR | R$ 2.000,00–2.428,91/mês | Link direto · [Aplicar](http://br.indeed.com/job/assistente-administrativo-log%C3%ADstica-fad128cd29ac0471) | jobspy/indeed | Atende: cargo: assistente administrativo; experiência transferível: rotinas administrativas; formação superior compatível |
+| 59% (alta) | REVISAR | Administrativo / Operações | CBRE | [Assistente Administrativo Operacional (Eventos)](https://br.indeed.com/viewjob?jk=4f40ff9a91b7e802) | 2026-12-07 | Rio de Janeiro, RJ, BR | não informada | Link direto · [Aplicar](https://jobs.quickin.io/cbre/jobs/6b1712ad965c060014c83708?src=Indeed) | jobspy/indeed | Atende: cargo: assistente administrativo; competências: sistemas; formação superior disponível |
+| 55% (alta) | REVISAR | Suporte / Atendimento | CARREFOUR & SAM'S | [OPERADOR DE ATENDIMENTO RETENÇÃO - CALL CENTER COMERCIAL - TAMBORÉ - SP](https://br.indeed.com/viewjob?jk=df8bc2c2292e4a9a) | 2026-12-08 | Barueri, SP, BR | não informada | Link direto · [Aplicar](https://carrefour.pandape.com.br/Detail/4011425?ov=5&xtor=AL-366332663&source=Indeed&utm_source=indeed&utm_medium=referral&utm_campaign=feed&utm_term=organic&utm_content=ats) | jobspy/indeed | Atende: cargo: atendimento; competências: atendimento; formação superior disponível |
 
 ## Saúde das fontes
 
-- **FreeHire**: 938 resultados brutos; 26 requisições OK; 0 falhas.
-- **Gupy**: 142 resultados brutos; 27 requisições OK; 0 falhas.
-- **JobSpy**: 136 resultados brutos; 18 requisições OK; 0 falhas.
+- **FreeHire**: 1112 resultados brutos; 26 requisições OK; 0 falhas.
+- **Gupy**: 156 resultados brutos; 27 requisições OK; 0 falhas.
+- **JobSpy**: 192 resultados brutos; 18 requisições OK; 0 falhas.
 
 > A porcentagem é uma compatibilidade estimada por regras transparentes. Quando a fonte não fornece a descrição completa, a confiança aparece como baixa e a pontuação é limitada para não criar falsa precisão.
