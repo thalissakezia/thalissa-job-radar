@@ -1,20 +1,34 @@
 # Thalissa Job Radar — novidades
 
-Executado em **2026-12-20 22:12 UTC**.
+Executado em **2026-12-21 20:06 UTC**.
 
-- Vagas únicas coletadas nesta execução: **247**
-- Vagas nunca vistas antes: **57**
-- Novas vagas descartadas por regra objetiva: **57**
-- Novas vagas para revisar/candidatar: **0**
+- Vagas únicas coletadas nesta execução: **250**
+- Vagas nunca vistas antes: **198**
+- Novas vagas descartadas por regra objetiva: **185**
+- Novas vagas para revisar/candidatar: **13**
 
 ## Novas vagas
 
-Nenhuma vaga atingiu os filtros nesta execução.
+| Compatibilidade | Recomendação | Currículo | Empresa | Vaga | Data | Local | Salário | Candidatura | Fonte | Análise |
+|---:|---|---|---|---|---|---|---|---|---|---|
+| 95% (alta) | VALE CANDIDATAR | Administrativo / Operações | Honda | [Assistente Administrativo - CRM](https://br.indeed.com/viewjob?jk=a51047588950b36d) | 2026-12-18 | Rio de Janeiro, RJ, BR | não informada | Link direto · [Aplicar](https://hondariotokio.pandape.com.br/Detail/4047093?ov=5&xtor=AL-366332663&source=Indeed&utm_source=indeed&utm_medium=referral&utm_campaign=feed&utm_term=organic&utm_content=ats) | jobspy/indeed | Atende: cargo: assistente administrativo; competências: excel, planilhas, indicadores, sistemas, atendimento; experiência transferível: rotinas administrativas |
+| 93% (alta) | VALE CANDIDATAR | Administrativo / Operações | Jobbol | [ASSISTENTE DE OPERAÇÕES DE GRUPOS - Avenida Paulista (CAEP Brasil)](https://br.indeed.com/viewjob?jk=0c7f31cdbbb11aa8) | 2026-12-18 | São Paulo, SP, BR | não informada | Link direto · [Aplicar](https://www.jobbol.com.br/vaga/241461-assistente-de-operacoes?cidade=3830) | jobspy/indeed | Atende: cargo: assistente de operações; competências: excel, planilhas, contratos, atendimento; formação superior compatível |
+| 89% (alta) | VALE CANDIDATAR | Administrativo / Operações | FUNDAÇÃO MUDES | [ASSISTENTE ADMINISTRATIVO/FINANCEIRO](https://br.indeed.com/viewjob?jk=9c404676ea79306d) | 2026-12-18 | Rio de Janeiro, RJ, BR | não informada | Link direto · [Aplicar](https://fundacaomudes.pandape.com.br/Detail/4044990?ov=5&xtor=AL-366332663&source=Indeed&utm_source=indeed&utm_medium=referral&utm_campaign=feed&utm_term=organic&utm_content=ats) | jobspy/indeed | Atende: cargo: assistente administrativo; competências: excel, indicadores, atendimento; experiência transferível: rotinas administrativas |
+| 85% (alta) | VALE CANDIDATAR | Administrativo / Operações | AZZAS 2154 FASHION & LIFESTYLE | [AZZAS F&L \| Assistente Administrativo](https://azzasfashion.gupy.io/job/eyJqb2JJZCI6MTI5NDk0NzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | 2026-12-21T19:45:44.090Z | Rio de Janeiro, Rio de Janeiro | não informada | Normal · [Aplicar](https://azzasfashion.gupy.io/job/eyJqb2JJZCI6MTI5NDk0NzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | gupy | Atende: cargo: assistente administrativo; competências: excel, relatórios, planilhas; formação superior disponível |
+| 73% (alta) | PODE VALER | Administrativo / Operações | Página de Carreira | [ASSISTENTE ADMINISTRATIVO (CAMINT) - RIO DE JANEIRO/RJ](https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTMwNTg3NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | 2026-12-21T11:35:12.262Z | Rio de Janeiro, Rio de Janeiro | não informada | Link direto · [Aplicar](https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTMwNTg3NDYsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed) | gupy | Atende: cargo: assistente administrativo; competências: excel; experiência transferível: rotinas administrativas |
+| 71% (alta) | PODE VALER | Suporte / Atendimento | Hardlink Informatica e Sistemas | [Assistente de Suporte Técnica I - Zona Sul - Porto Alegre -RS](https://br.indeed.com/viewjob?jk=a2232d9b664c8bfa) | 2026-12-18 | Porto Alegre, RS, BR | não informada | Link direto · [Aplicar](https://hardlink.vagas.solides.com.br/vaga/968785?origem=indeed) | jobspy/indeed | Atende: cargo: suporte; competências: atendimento, sistemas; formação superior compatível / Possíveis lacunas: redes/TCP-IP |
+| 70% (alta) | PODE VALER | BI / Dados | MTP Métodos e Tecnologia – Brasil | [Banco de Talentos 13061084 - Engenheiro de Dados - Governança e Qualidade de Dados](https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTMwNjEwODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | 2026-12-21T16:30:01.553Z | não informada | não informada | Normal · [Aplicar](https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTMwNjEwODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | gupy | Atende: cargo: qualidade de dados; competências: dashboard, sql, indicador, relatório, python, etl; experiência transferível: qualidade de dados, relatórios, indicadores / Possíveis lacunas: Azure, Spark |
+| 70% (baixa) | REVISAR DESCRIÇÃO | Administrativo / Operações | Otis Elevator Co. | [ASSISTENTE ADMINISTRATIVO - EXCLUSIVA PARA PCD - RIO DE JANEIRO](https://www.linkedin.com/jobs/view/4503675043) | 2026-12-21 | Rio de Janeiro, Rio de Janeiro, Brazil | não informada | Normal · [Aplicar](https://www.linkedin.com/jobs/view/4503675043) | jobspy/linkedin | Atende: cargo: assistente administrativo; formação superior disponível; nível de entrada/júnior |
+| 68% (alta) | PODE VALER | Suporte / Atendimento | テックマヒンドラリミテッド | [EXCLUSIVO PCD: Atendente de Suporte Técnico Bilíngue (PORT+ENG // PORT + ESP)](https://br.indeed.com/viewjob?jk=9654d7245b1bc1cb) | 2026-12-21 | São Paulo, SP, BR | não informada | Link direto · [Aplicar](http://br.indeed.com/job/exclusivo-pcd-atendente-de-suporte-t%C3%A9cnico-bil%C3%ADngue-porteng-port-esp-9654d7245b1bc1cb) | jobspy/indeed | Atende: cargo: suporte técnico, suporte; competências: atendimento, sistemas; formação superior disponível |
+| 68% (alta) | PODE VALER | Suporte / Atendimento | CALLINK | [Operador de Atendimento INTERNACIONAL- Home Office ( Trilíngue ) - RESIDIR EM SP](https://br.indeed.com/viewjob?jk=d5633e3e8c0e05c3) | 2026-12-21 | São Paulo, SP, BR | não informada | Link direto · [Aplicar](http://br.indeed.com/job/operador-de-atendimento-internacional-home-office-tril%C3%ADngue-residir-em-sp-d5633e3e8c0e05c3) | jobspy/indeed | Atende: cargo: atendimento; competências: atendimento, sistemas; formação superior disponível |
+| 65% (baixa) | REVISAR DESCRIÇÃO | BI / Dados | BairesDev | [Data Analyst (Azure Data Platform & Power BI) - Remote Work](https://www.linkedin.com/jobs/view/4504062471) | 2026-12-21 | Brazil | não informada | Normal · [Aplicar](https://www.linkedin.com/jobs/view/4504062471) | jobspy/linkedin | Atende: cargo: power bi, data analyst; competências: power bi; formação superior disponível / Possíveis lacunas: Azure |
+| 65% (baixa) | REVISAR DESCRIÇÃO | BI / Dados | BairesDev | [Business Analyst (Azure Data Platform & Power BI) - Remote Work](https://www.linkedin.com/jobs/view/4504047997) | 2026-12-21 | Brazil | não informada | Normal · [Aplicar](https://www.linkedin.com/jobs/view/4504047997) | jobspy/linkedin | Atende: cargo: power bi; competências: power bi; formação superior disponível / Possíveis lacunas: Azure |
+| 56% (baixa) | REVISAR DESCRIÇÃO | Administrativo / Operações | DMS LOGISTICS | [DMS LOG \| Air Freight Operations Analyst \| Inland (USA)](https://www.linkedin.com/jobs/view/4503110608) | 2026-12-21 | Rio de Janeiro, Rio de Janeiro, Brazil | não informada | Normal · [Aplicar](https://www.linkedin.com/jobs/view/4503110608) | jobspy/linkedin | Atende: cargo: operations analyst; formação superior disponível |
 
 ## Saúde das fontes
 
-- **FreeHire**: 1106 resultados brutos; 26 requisições OK; 0 falhas.
-- **Gupy**: 117 resultados brutos; 25 requisições OK; 0 falhas.
-- **JobSpy**: 154 resultados brutos; 18 requisições OK; 0 falhas.
+- **FreeHire**: 1018 resultados brutos; 26 requisições OK; 0 falhas.
+- **Gupy**: 102 resultados brutos; 25 requisições OK; 0 falhas.
+- **JobSpy**: 161 resultados brutos; 18 requisições OK; 0 falhas.
 
 > A porcentagem é uma compatibilidade estimada por regras transparentes. Quando a fonte não fornece a descrição completa, a confiança aparece como baixa e a pontuação é limitada para não criar falsa precisão.
