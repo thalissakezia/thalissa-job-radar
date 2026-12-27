@@ -1,6 +1,6 @@
 # Thalissa Job Radar — vagas atuais compatíveis
 
-Gerado em **2026-12-27 17:18 UTC**.
+Gerado em **2026-12-27 22:49 UTC**.
 
 Total aprovado pelos filtros nesta execução: **0**.
 
