@@ -1,9 +1,19 @@
 # Thalissa Job Radar — vagas atuais compatíveis
 
-Gerado em **2026-12-27 22:49 UTC**.
+Gerado em **2026-12-28 21:25 UTC**.
 
-Total aprovado pelos filtros nesta execução: **0**.
+Total aprovado pelos filtros nesta execução: **9**.
 
 Este relatório inclui vagas já vistas anteriormente e serve para revisar a qualidade do ranking por currículo.
 
-Nenhuma vaga atingiu os filtros nesta execução.
+| Compatibilidade | Recomendação | Currículo | Empresa | Vaga | Data | Local | Salário | Candidatura | Fonte | Análise |
+|---:|---|---|---|---|---|---|---|---|---|---|
+| 95% (alta) | VALE CANDIDATAR | Administrativo / Operações | Prime Talentos | [Assistente de Operações](https://talentosprime.gupy.io/job/eyJqb2JJZCI6MTMwODAzMDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | 2026-12-28T20:10:18.910Z | Nova Iguaçu, Rio de Janeiro | não informada | Normal · [Aplicar](https://talentosprime.gupy.io/job/eyJqb2JJZCI6MTMwODAzMDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal) | gupy | Atende: cargo: assistente de operações; competências: excel, relatórios, planilhas, sistemas, atendimento; experiência transferível: rotinas administrativas |
+| 70% (baixa) | REVISAR DESCRIÇÃO | Administrativo / Operações | Metrô Rio | [Assistente Administrativo (Serviços Programados Mro)](https://www.linkedin.com/jobs/view/4505811438) | 2026-12-28 | Rio de Janeiro, Rio de Janeiro, Brazil | não informada | Normal · [Aplicar](https://www.linkedin.com/jobs/view/4505811438) | jobspy/linkedin | Atende: cargo: assistente administrativo; formação superior disponível; nível de entrada/júnior |
+| 65% (baixa) | REVISAR DESCRIÇÃO | BI / Dados | Capgemini | [FBS Business System Analyst (SQL & Power BI) (Remote)](https://www.linkedin.com/jobs/view/4491474369) | 2026-12-28 | Brazil | não informada | Easy Apply · [Aplicar](https://www.linkedin.com/jobs/view/4491474369) | jobspy/linkedin | Atende: cargo: power bi; competências: power bi, sql; formação superior disponível |
+| 63% (alta) | PODE VALER | Suporte / Atendimento | PONTOTEL | [Analista de Gestão de Projetos de Implantação (Remoto)](https://br.indeed.com/viewjob?jk=ac726fa36d58026e) | 2026-12-28 | São Paulo, SP, BR | não informada | Link direto · [Aplicar](https://oportunidades.mindsight.com.br/pontotel/196/) | jobspy/indeed | Atende: cargo: implantação; competências: sistemas, planilhas; formação superior compatível |
+| 63% (alta) | PODE VALER | Administrativo / Operações | Jobbol | [AUXILIAR ADMINISTRATIVO - Barra da Tijuca (Real Seg)](https://br.indeed.com/viewjob?jk=7952d1c59989ef90) | 2026-12-28 | Rio de Janeiro, RJ, BR | não informada | Link direto · [Aplicar](https://www.jobbol.com.br/vaga/251021-auxiliar-administrativo?cidade=3243) | jobspy/indeed | Atende: cargo: auxiliar administrativo; competências: documentos; experiência transferível: rotinas administrativas |
+| 56% (baixa) | REVISAR DESCRIÇÃO | Administrativo / Operações | Cremona Capital | [Analista de operações](https://www.linkedin.com/jobs/view/4506847653) | 2026-12-28 | Rio de Janeiro, Rio de Janeiro, Brazil | não informada | Easy Apply · [Aplicar](https://www.linkedin.com/jobs/view/4506847653) | jobspy/linkedin | Atende: cargo: analista de operações; formação superior disponível |
+| 53% (alta) | REVISAR | Administrativo / Operações | Caderno Nacional | [Assistente Administrativo - Sem experiência](https://br.indeed.com/viewjob?jk=2b9b40cfeb4808ce) | 2026-12-28 | Rio de Janeiro, RJ, BR | não informada | Link direto · [Aplicar](https://cadernonacional.com.br/vagas/assistente-administrativo/87358434?source=Indeed) | jobspy/indeed | Atende: cargo: assistente administrativo; formação superior disponível; nível de entrada/júnior |
+| 52% (baixa) | REVISAR DESCRIÇÃO | Administrativo / Operações | BairesDev | [Analista Administrativo - Trabalho Remoto](https://www.linkedin.com/jobs/view/4505587124) | 2026-12-28 | Brazil | não informada | Normal · [Aplicar](https://www.linkedin.com/jobs/view/4505587124) | jobspy/linkedin | Atende: cargo: analista administrativo; formação superior disponível |
+| 30% (alta) | REVISAR | Administrativo / Operações | Capco | [Analista Administrativo - Hibrido](https://br.indeed.com/viewjob?jk=7c48f137d68772ed) | 2026-12-28 | Rio de Janeiro, RJ, BR | não informada | Link direto · [Aplicar](https://grnh.se/vd7mpj9t1us) | jobspy/indeed | Atende: cargo: analista administrativo; formação superior disponível / Possíveis lacunas: SAP |
