@@ -2,6 +2,186 @@
   "version": 1,
   "jobs": [
     {
+      "fingerprint": "676a81145cd72bff9c97027700d715662a5fe644",
+      "job_key": "jobspy/indeed:in-2f2c8a58924ad29e",
+      "source": "jobspy/indeed",
+      "external_id": "in-2f2c8a58924ad29e",
+      "title": "Enfermeiro(a) - CME",
+      "company": "Unimed",
+      "location": "São José, SC, BR",
+      "url": "https://br.indeed.com/viewjob?jk=2f2c8a58924ad29e",
+      "posted_at": "2026-12-30",
+      "first_seen": "2027-01-01T00:05:26.366514+00:00",
+      "last_seen": "2027-01-01T00:05:26.366514+00:00",
+      "score": 0,
+      "label": "DESCARTADA"
+    },
+    {
+      "fingerprint": "3c03a929310017f5cff8101f7b2ab7b5d3fdc59b",
+      "job_key": "jobspy/indeed:in-bc58d7175611671a",
+      "source": "jobspy/indeed",
+      "external_id": "in-bc58d7175611671a",
+      "title": "Atendimento ao Cliente - PcD - Rio de Janeiro",
+      "company": "Bodytech",
+      "location": "Rio de Janeiro, RJ, BR",
+      "url": "https://br.indeed.com/viewjob?jk=bc58d7175611671a",
+      "posted_at": "2026-12-30",
+      "first_seen": "2027-01-01T00:05:26.334644+00:00",
+      "last_seen": "2027-01-01T00:05:26.334644+00:00",
+      "score": 8,
+      "label": "SECUNDÁRIA"
+    },
+    {
+      "fingerprint": "e1f5aed246f1c8d00eaed86496390eb4ef331cfa",
+      "job_key": "jobspy/indeed:in-28b293182166f884",
+      "source": "jobspy/indeed",
+      "external_id": "in-28b293182166f884",
+      "title": "Operador de loja para padaria.",
+      "company": "Padaria Guanabara de Brás de Pina",
+      "location": "Brás de Pina, RJ, BR",
+      "url": "https://br.indeed.com/viewjob?jk=28b293182166f884",
+      "posted_at": "2026-12-31",
+      "first_seen": "2027-01-01T00:05:26.326588+00:00",
+      "last_seen": "2027-01-01T00:05:26.326588+00:00",
+      "score": 0,
+      "label": "DESCARTADA"
+    },
+    {
+      "fingerprint": "75a0ff44f88f7fd84cfef197d5e3e53b60921d24",
+      "job_key": "jobspy/indeed:in-6a15a7edd8af8f3e",
+      "source": "jobspy/indeed",
+      "external_id": "in-6a15a7edd8af8f3e",
+      "title": "Operador(a) de loja",
+      "company": "Drogaria Princesa",
+      "location": "Zona Sul do Rio de Janeiro, RJ, BR",
+      "url": "https://br.indeed.com/viewjob?jk=6a15a7edd8af8f3e",
+      "posted_at": "2026-12-31",
+      "first_seen": "2027-01-01T00:05:26.325545+00:00",
+      "last_seen": "2027-01-01T00:05:26.325545+00:00",
+      "score": 0,
+      "label": "DESCARTADA"
+    },
+    {
+      "fingerprint": "b945a725dbf11f1bf0132812b7cb69b566557832",
+      "job_key": "jobspy/indeed:in-aa1fea586c3f0f9a",
+      "source": "jobspy/indeed",
+      "external_id": "in-aa1fea586c3f0f9a",
+      "title": "OPERADOR DE LOJA CARREFOUR BARRA DA TIJUCA",
+      "company": "CARREFOUR & SAM'S",
+      "location": "Rio de Janeiro, RJ, BR",
+      "url": "https://br.indeed.com/viewjob?jk=aa1fea586c3f0f9a",
+      "posted_at": "2026-12-31",
+      "first_seen": "2027-01-01T00:05:26.323406+00:00",
+      "last_seen": "2027-01-01T00:05:26.323406+00:00",
+      "score": 0,
+      "label": "DESCARTADA"
+    },
+    {
+      "fingerprint": "570ddf0d2b4364bec8071417a9848224329c69ef",
+      "job_key": "jobspy/linkedin:li-4505397822",
+      "source": "jobspy/linkedin",
+      "external_id": "li-4505397822",
+      "title": "ESTÁGIO - QUALIDADE DE MERCADO - JPGA",
+      "company": "Coca-Cola Andina Brasil",
+      "location": "Rio de Janeiro, Rio de Janeiro, Brazil",
+      "url": "https://www.linkedin.com/jobs/view/4505397822",
+      "posted_at": "2026-12-30",
+      "first_seen": "2027-01-01T00:05:26.299859+00:00",
+      "last_seen": "2027-01-01T00:05:26.299859+00:00",
+      "score": 0,
+      "label": "DESCARTADA"
+    },
+    {
+      "fingerprint": "441da600ae3111765dda9f5b63796e812c3be650",
+      "job_key": "jobspy/linkedin:li-4505703562",
+      "source": "jobspy/linkedin",
+      "external_id": "li-4505703562",
+      "title": "Assistente de Processos - Rio de Janeiro/RJ",
+      "company": "Brasif Máquinas",
+      "location": "Rio de Janeiro, Rio de Janeiro, Brazil",
+      "url": "https://www.linkedin.com/jobs/view/4505703562",
+      "posted_at": "2026-12-30",
+      "first_seen": "2027-01-01T00:05:26.297516+00:00",
+      "last_seen": "2027-01-01T00:05:26.297516+00:00",
+      "score": 0,
+      "label": "DESCARTADA"
+    },
+    {
+      "fingerprint": "2b27d60b5d9b1620674eadc7c748340da1a1ac1f",
+      "job_key": "jobspy/linkedin:li-4507825526",
+      "source": "jobspy/linkedin",
+      "external_id": "li-4507825526",
+      "title": "ANALISTA DE SUPORTE COMPUTACIONAL SÊNIOR",
+      "company": "4DF Connect",
+      "location": "Rio de Janeiro, Rio de Janeiro, Brazil",
+      "url": "https://www.linkedin.com/jobs/view/4507825526",
+      "posted_at": "2026-12-31",
+      "first_seen": "2027-01-01T00:05:26.295594+00:00",
+      "last_seen": "2027-01-01T00:05:26.295594+00:00",
+      "score": 0,
+      "label": "DESCARTADA"
+    },
+    {
+      "fingerprint": "b46055713bb50386cc4bff93a736a2f2b189a293",
+      "job_key": "jobspy/linkedin:li-4500435898",
+      "source": "jobspy/linkedin",
+      "external_id": "li-4500435898",
+      "title": "Analista de Negócios Pleno - Ênfase em Gestão de Contratos - Híbrido - Macaé/RJ",
+      "company": "Capco",
+      "location": "Greater Rio de Janeiro",
+      "url": "https://www.linkedin.com/jobs/view/4500435898",
+      "posted_at": "2026-12-31",
+      "first_seen": "2027-01-01T00:05:26.293948+00:00",
+      "last_seen": "2027-01-01T00:05:26.293948+00:00",
+      "score": 0,
+      "label": "DESCARTADA"
+    },
+    {
+      "fingerprint": "5f79c0c422dda16292593d7a7861934763b32311",
+      "job_key": "jobspy/linkedin:li-4500441812",
+      "source": "jobspy/linkedin",
+      "external_id": "li-4500441812",
+      "title": "Analista de Negócios Pleno - Ênfase em Planejamento de Contratos - Híbrido - Macaé/RJ",
+      "company": "Capco",
+      "location": "Greater Rio de Janeiro",
+      "url": "https://www.linkedin.com/jobs/view/4500441812",
+      "posted_at": "2026-12-31",
+      "first_seen": "2027-01-01T00:05:26.293109+00:00",
+      "last_seen": "2027-01-01T00:05:26.293109+00:00",
+      "score": 0,
+      "label": "DESCARTADA"
+    },
+    {
+      "fingerprint": "008e9709c2f242d46b7a23f3f4007c1d7779261b",
+      "job_key": "jobspy/linkedin:li-4500418455",
+      "source": "jobspy/linkedin",
+      "external_id": "li-4500418455",
+      "title": "Analista de Informações Comerciais Junior / Vaga afirmativa para Pessoas com Deficiência (PcD)",
+      "company": "MAG Seguros",
+      "location": "Rio de Janeiro, Rio de Janeiro, Brazil",
+      "url": "https://www.linkedin.com/jobs/view/4500418455",
+      "posted_at": "2026-12-31",
+      "first_seen": "2027-01-01T00:05:26.291990+00:00",
+      "last_seen": "2027-01-01T00:05:26.291990+00:00",
+      "score": 0,
+      "label": "DESCARTADA"
+    },
+    {
+      "fingerprint": "d94cf2e48222f715121870fd11f2bbce33d73b05",
+      "job_key": "gupy:13086308",
+      "source": "gupy",
+      "external_id": "13086308",
+      "title": "Operador Trainee - Unidade I",
+      "company": "INNOVA - TRABALHE CONOSCO",
+      "location": "Manaus, Amazonas",
+      "url": "https://innova.gupy.io/job/eyJqb2JJZCI6MTMwODYzMDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "posted_at": "2026-12-31T19:09:31.945Z",
+      "first_seen": "2027-01-01T00:05:26.183038+00:00",
+      "last_seen": "2027-01-01T00:05:26.183038+00:00",
+      "score": 0,
+      "label": "DESCARTADA"
+    },
+    {
       "fingerprint": "b98ab895f3fdfd53935e869212f5d39a8b49fc9f",
       "job_key": "jobspy/indeed:in-798908fedf313cfd",
       "source": "jobspy/indeed",
@@ -12,7 +192,7 @@
       "url": "https://br.indeed.com/viewjob?jk=798908fedf313cfd",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T18:29:28.615479+00:00",
-      "last_seen": "2026-12-31T18:29:28.615479+00:00",
+      "last_seen": "2027-01-01T00:05:26.365295+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -27,7 +207,7 @@
       "url": "https://br.indeed.com/viewjob?jk=7152479df5b7cb0e",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T18:29:28.611750+00:00",
-      "last_seen": "2026-12-31T18:29:28.611750+00:00",
+      "last_seen": "2027-01-01T00:05:26.359905+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -42,7 +222,7 @@
       "url": "https://br.indeed.com/viewjob?jk=5338591801a7ea7c",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T18:29:28.610230+00:00",
-      "last_seen": "2026-12-31T18:29:28.610230+00:00",
+      "last_seen": "2027-01-01T00:05:26.358550+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -57,7 +237,7 @@
       "url": "https://br.indeed.com/viewjob?jk=1949928f771408fc",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T18:29:28.607805+00:00",
-      "last_seen": "2026-12-31T18:29:28.607805+00:00",
+      "last_seen": "2027-01-01T00:05:26.355537+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -72,7 +252,7 @@
       "url": "https://br.indeed.com/viewjob?jk=63cdee32726872cc",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T18:29:28.603740+00:00",
-      "last_seen": "2026-12-31T18:29:28.603740+00:00",
+      "last_seen": "2027-01-01T00:05:26.356832+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -87,7 +267,7 @@
       "url": "https://br.indeed.com/viewjob?jk=5f9bea0351e06136",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T18:29:28.601985+00:00",
-      "last_seen": "2026-12-31T18:29:28.601985+00:00",
+      "last_seen": "2027-01-01T00:05:26.364150+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -102,7 +282,7 @@
       "url": "https://br.indeed.com/viewjob?jk=9e6063649becfd98",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T18:29:28.588757+00:00",
-      "last_seen": "2026-12-31T18:29:28.588757+00:00",
+      "last_seen": "2027-01-01T00:05:26.350059+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -117,7 +297,7 @@
       "url": "https://br.indeed.com/viewjob?jk=4aa34348910e4fbb",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T18:29:28.586822+00:00",
-      "last_seen": "2026-12-31T18:29:28.586822+00:00",
+      "last_seen": "2027-01-01T00:05:26.348716+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -132,7 +312,7 @@
       "url": "https://br.indeed.com/viewjob?jk=4cbe555b02411e79",
       "posted_at": "2026-12-31",
       "first_seen": "2026-12-31T18:29:28.583998+00:00",
-      "last_seen": "2026-12-31T18:29:28.583998+00:00",
+      "last_seen": "2027-01-01T00:05:26.343744+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -177,7 +357,7 @@
       "url": "https://br.indeed.com/viewjob?jk=e637262d1db8d88f",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T18:29:28.576464+00:00",
-      "last_seen": "2026-12-31T18:29:28.576464+00:00",
+      "last_seen": "2027-01-01T00:05:26.341638+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -192,7 +372,7 @@
       "url": "https://br.indeed.com/viewjob?jk=840bdfee3583f251",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T18:29:28.575208+00:00",
-      "last_seen": "2026-12-31T18:29:28.575208+00:00",
+      "last_seen": "2027-01-01T00:05:26.340636+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -222,7 +402,7 @@
       "url": "https://br.indeed.com/viewjob?jk=bd49c43a70046cf4",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T18:29:28.572395+00:00",
-      "last_seen": "2026-12-31T18:29:28.572395+00:00",
+      "last_seen": "2027-01-01T00:05:26.342475+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -237,7 +417,7 @@
       "url": "https://br.indeed.com/viewjob?jk=0887753ce33bf770",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T18:29:28.566240+00:00",
-      "last_seen": "2026-12-31T18:29:28.566240+00:00",
+      "last_seen": "2027-01-01T00:05:26.328072+00:00",
       "score": 10,
       "label": "SECUNDÁRIA"
     },
@@ -252,7 +432,7 @@
       "url": "https://br.indeed.com/viewjob?jk=2f23694ce19f8978",
       "posted_at": "2026-12-31",
       "first_seen": "2026-12-31T18:29:28.560805+00:00",
-      "last_seen": "2026-12-31T18:29:28.560805+00:00",
+      "last_seen": "2027-01-01T00:05:26.322311+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -267,7 +447,7 @@
       "url": "https://br.indeed.com/viewjob?jk=0792bdf61663b6a8",
       "posted_at": "2026-12-31",
       "first_seen": "2026-12-31T18:29:28.559633+00:00",
-      "last_seen": "2026-12-31T18:29:28.559633+00:00",
+      "last_seen": "2027-01-01T00:05:26.324412+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -402,7 +582,7 @@
       "url": "https://br.indeed.com/viewjob?jk=b42ae6bf5a408646",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T18:29:28.530462+00:00",
-      "last_seen": "2026-12-31T18:29:28.530462+00:00",
+      "last_seen": "2027-01-01T00:05:26.316294+00:00",
       "score": 10,
       "label": "SECUNDÁRIA"
     },
@@ -702,7 +882,7 @@
       "url": "https://br.indeed.com/viewjob?jk=cd4be099fe70bf65",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T18:29:28.490222+00:00",
-      "last_seen": "2026-12-31T18:29:28.490222+00:00",
+      "last_seen": "2027-01-01T00:05:26.311608+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -717,7 +897,7 @@
       "url": "https://br.indeed.com/viewjob?jk=35b53601c6cee257",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T18:29:28.482786+00:00",
-      "last_seen": "2026-12-31T18:29:28.482786+00:00",
+      "last_seen": "2027-01-01T00:05:26.305152+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -732,7 +912,7 @@
       "url": "https://br.indeed.com/viewjob?jk=48d49e01b6b03bb1",
       "posted_at": "2026-12-31",
       "first_seen": "2026-12-31T18:29:28.478863+00:00",
-      "last_seen": "2026-12-31T18:29:28.478863+00:00",
+      "last_seen": "2027-01-01T00:05:26.301769+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -972,7 +1152,7 @@
       "url": "https://caedu.gupy.io/job/eyJqb2JJZCI6MTMwNjI0NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T10:08:54.279Z",
       "first_seen": "2026-12-31T18:29:28.417526+00:00",
-      "last_seen": "2026-12-31T18:29:28.417526+00:00",
+      "last_seen": "2027-01-01T00:05:26.254046+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -987,7 +1167,7 @@
       "url": "https://caedu.gupy.io/job/eyJqb2JJZCI6MTMwNTc5NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T10:09:55.063Z",
       "first_seen": "2026-12-31T18:29:28.416147+00:00",
-      "last_seen": "2026-12-31T18:29:28.416147+00:00",
+      "last_seen": "2027-01-01T00:05:26.252844+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1002,7 +1182,7 @@
       "url": "https://caedu.gupy.io/job/eyJqb2JJZCI6MTMwNTUwNTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T10:10:40.900Z",
       "first_seen": "2026-12-31T18:29:28.414314+00:00",
-      "last_seen": "2026-12-31T18:29:28.414314+00:00",
+      "last_seen": "2027-01-01T00:05:26.251494+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1017,7 +1197,7 @@
       "url": "https://caedu.gupy.io/job/eyJqb2JJZCI6MTMwODY5NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T11:21:32.295Z",
       "first_seen": "2026-12-31T18:29:28.411414+00:00",
-      "last_seen": "2026-12-31T18:29:28.411414+00:00",
+      "last_seen": "2027-01-01T00:05:26.248868+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1032,7 +1212,7 @@
       "url": "https://caedu.gupy.io/job/eyJqb2JJZCI6MTMwODQwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T11:24:18.639Z",
       "first_seen": "2026-12-31T18:29:28.408509+00:00",
-      "last_seen": "2026-12-31T18:29:28.408509+00:00",
+      "last_seen": "2027-01-01T00:05:26.246469+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1047,7 +1227,7 @@
       "url": "https://assai.gupy.io/job/eyJqb2JJZCI6MTMwNzE5NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T11:25:02.362Z",
       "first_seen": "2026-12-31T18:29:28.406680+00:00",
-      "last_seen": "2026-12-31T18:29:28.406680+00:00",
+      "last_seen": "2027-01-01T00:05:26.245256+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1062,7 +1242,7 @@
       "url": "https://caedu.gupy.io/job/eyJqb2JJZCI6MTMwNzg4MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T11:27:08.054Z",
       "first_seen": "2026-12-31T18:29:28.402029+00:00",
-      "last_seen": "2026-12-31T18:29:28.402029+00:00",
+      "last_seen": "2027-01-01T00:05:26.241736+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1077,7 +1257,7 @@
       "url": "https://caedu.gupy.io/job/eyJqb2JJZCI6MTMwNzgzODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T11:29:35.824Z",
       "first_seen": "2026-12-31T18:29:28.399023+00:00",
-      "last_seen": "2026-12-31T18:29:28.399023+00:00",
+      "last_seen": "2027-01-01T00:05:26.239237+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1092,7 +1272,7 @@
       "url": "https://caedu.gupy.io/job/eyJqb2JJZCI6MTMwNjg3NzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T11:31:23.271Z",
       "first_seen": "2026-12-31T18:29:28.396178+00:00",
-      "last_seen": "2026-12-31T18:29:28.396178+00:00",
+      "last_seen": "2027-01-01T00:05:26.236624+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1107,7 +1287,7 @@
       "url": "https://caedu.gupy.io/job/eyJqb2JJZCI6MTMwNjQ1NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T11:32:14.455Z",
       "first_seen": "2026-12-31T18:29:28.394810+00:00",
-      "last_seen": "2026-12-31T18:29:28.394810+00:00",
+      "last_seen": "2027-01-01T00:05:26.235343+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1122,7 +1302,7 @@
       "url": "https://gpa.gupy.io/job/eyJqb2JJZCI6MTMwNTgwNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T11:59:18.649Z",
       "first_seen": "2026-12-31T18:29:28.391979+00:00",
-      "last_seen": "2026-12-31T18:29:28.391979+00:00",
+      "last_seen": "2027-01-01T00:05:26.232889+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1137,7 +1317,7 @@
       "url": "https://gpa.gupy.io/job/eyJqb2JJZCI6MTMwODkzNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T12:11:00.551Z",
       "first_seen": "2026-12-31T18:29:28.389261+00:00",
-      "last_seen": "2026-12-31T18:29:28.389261+00:00",
+      "last_seen": "2027-01-01T00:05:26.230501+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1152,7 +1332,7 @@
       "url": "https://gpa.gupy.io/job/eyJqb2JJZCI6MTMwNTgwODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T12:11:18.923Z",
       "first_seen": "2026-12-31T18:29:28.387852+00:00",
-      "last_seen": "2026-12-31T18:29:28.387852+00:00",
+      "last_seen": "2027-01-01T00:05:26.229341+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1167,7 +1347,7 @@
       "url": "https://gpa.gupy.io/job/eyJqb2JJZCI6MTMwNTgwNzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T12:17:09.445Z",
       "first_seen": "2026-12-31T18:29:28.386070+00:00",
-      "last_seen": "2026-12-31T18:29:28.386070+00:00",
+      "last_seen": "2027-01-01T00:05:26.228073+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1182,7 +1362,7 @@
       "url": "https://estagiarioseaprendizesgpa.gupy.io/job/eyJqb2JJZCI6MTMwNTgwOTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T12:21:11.524Z",
       "first_seen": "2026-12-31T18:29:28.384682+00:00",
-      "last_seen": "2026-12-31T18:29:28.384682+00:00",
+      "last_seen": "2027-01-01T00:05:26.226889+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1197,7 +1377,7 @@
       "url": "https://studioz.gupy.io/job/eyJqb2JJZCI6MTMwODc4NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T12:28:04.590Z",
       "first_seen": "2026-12-31T18:29:28.382972+00:00",
-      "last_seen": "2026-12-31T18:29:28.382972+00:00",
+      "last_seen": "2027-01-01T00:05:26.225717+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1212,7 +1392,7 @@
       "url": "https://gruporbs.gupy.io/job/eyJqb2JJZCI6MTMwOTAzMDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T12:41:15.333Z",
       "first_seen": "2026-12-31T18:29:28.381654+00:00",
-      "last_seen": "2026-12-31T18:29:28.381654+00:00",
+      "last_seen": "2027-01-01T00:05:26.224553+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1227,7 +1407,7 @@
       "url": "https://gpa.gupy.io/job/eyJqb2JJZCI6MTMwODkxODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T13:02:30.422Z",
       "first_seen": "2026-12-31T18:29:28.380218+00:00",
-      "last_seen": "2026-12-31T18:29:28.380218+00:00",
+      "last_seen": "2027-01-01T00:05:26.223143+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1242,7 +1422,7 @@
       "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwMjgyMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T13:13:01.213Z",
       "first_seen": "2026-12-31T18:29:28.376253+00:00",
-      "last_seen": "2026-12-31T18:29:28.378833+00:00",
+      "last_seen": "2027-01-01T00:05:26.221890+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1257,7 +1437,7 @@
       "url": "https://cencosudbrasil.gupy.io/job/eyJqb2JJZCI6MTMwMjk2MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T13:31:03.791Z",
       "first_seen": "2026-12-31T18:29:28.374876+00:00",
-      "last_seen": "2026-12-31T18:29:28.374876+00:00",
+      "last_seen": "2027-01-01T00:05:26.216999+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1272,7 +1452,7 @@
       "url": "https://grupozenir.gupy.io/job/eyJqb2JJZCI6MTMwOTAzMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T14:05:42.938Z",
       "first_seen": "2026-12-31T18:29:28.373452+00:00",
-      "last_seen": "2026-12-31T18:29:28.373452+00:00",
+      "last_seen": "2027-01-01T00:05:26.215998+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1287,7 +1467,7 @@
       "url": "https://vemprasabesp.gupy.io/job/eyJqb2JJZCI6MTMwOTA1NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T14:20:29.658Z",
       "first_seen": "2026-12-31T18:29:28.370644+00:00",
-      "last_seen": "2026-12-31T18:29:28.370644+00:00",
+      "last_seen": "2027-01-01T00:05:26.213826+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1302,7 +1482,7 @@
       "url": "https://gpa.gupy.io/job/eyJqb2JJZCI6MTMwOTA2MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T14:26:49.103Z",
       "first_seen": "2026-12-31T18:29:28.369046+00:00",
-      "last_seen": "2026-12-31T18:29:28.369046+00:00",
+      "last_seen": "2027-01-01T00:05:26.212443+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1317,7 +1497,7 @@
       "url": "https://cencosudbrasil.gupy.io/job/eyJqb2JJZCI6MTMwODIzMjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T14:27:34.399Z",
       "first_seen": "2026-12-31T18:29:28.367182+00:00",
-      "last_seen": "2026-12-31T18:29:28.367182+00:00",
+      "last_seen": "2027-01-01T00:05:26.201166+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1332,7 +1512,7 @@
       "url": "https://barcelos.gupy.io/job/eyJqb2JJZCI6MTMwNzM5MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T14:27:58.518Z",
       "first_seen": "2026-12-31T18:29:28.360336+00:00",
-      "last_seen": "2026-12-31T18:29:28.365123+00:00",
+      "last_seen": "2027-01-01T00:05:26.200134+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1347,7 +1527,7 @@
       "url": "https://piracanjuba.gupy.io/job/eyJqb2JJZCI6MTMwNTg3NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T14:35:38.984Z",
       "first_seen": "2026-12-31T18:29:28.359049+00:00",
-      "last_seen": "2026-12-31T18:29:28.359049+00:00",
+      "last_seen": "2027-01-01T00:05:26.194573+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1362,7 +1542,7 @@
       "url": "https://gpa.gupy.io/job/eyJqb2JJZCI6MTMwODU5NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T14:45:51.139Z",
       "first_seen": "2026-12-31T18:29:28.357730+00:00",
-      "last_seen": "2026-12-31T18:29:28.357730+00:00",
+      "last_seen": "2027-01-01T00:05:26.193453+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1377,7 +1557,7 @@
       "url": "https://piracanjuba.gupy.io/job/eyJqb2JJZCI6MTMwODg0NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T14:46:52.024Z",
       "first_seen": "2026-12-31T18:29:28.356456+00:00",
-      "last_seen": "2026-12-31T18:29:28.356456+00:00",
+      "last_seen": "2027-01-01T00:05:26.192339+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1392,7 +1572,7 @@
       "url": "https://gpa.gupy.io/job/eyJqb2JJZCI6MTMwODU5MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T14:54:31.861Z",
       "first_seen": "2026-12-31T18:29:28.355287+00:00",
-      "last_seen": "2026-12-31T18:29:28.355287+00:00",
+      "last_seen": "2027-01-01T00:05:26.191210+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1407,7 +1587,7 @@
       "url": "https://barcelos.gupy.io/job/eyJqb2JJZCI6MTI5NjkyNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T15:08:58.591Z",
       "first_seen": "2026-12-31T18:29:28.353892+00:00",
-      "last_seen": "2026-12-31T18:29:28.353892+00:00",
+      "last_seen": "2027-01-01T00:05:26.190072+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1422,7 +1602,7 @@
       "url": "https://grupojbs.gupy.io/job/eyJqb2JJZCI6MTMwOTA4MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T16:22:08.928Z",
       "first_seen": "2026-12-31T18:29:28.351375+00:00",
-      "last_seen": "2026-12-31T18:29:28.351375+00:00",
+      "last_seen": "2027-01-01T00:05:26.187961+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1437,7 +1617,7 @@
       "url": "https://grupohiperfarma.gupy.io/job/eyJqb2JJZCI6MTMwMzcxMjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T16:34:10.714Z",
       "first_seen": "2026-12-31T18:29:28.349787+00:00",
-      "last_seen": "2026-12-31T18:29:28.349787+00:00",
+      "last_seen": "2027-01-01T00:05:26.186765+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1452,7 +1632,7 @@
       "url": "https://cimentonacional.gupy.io/job/eyJqb2JJZCI6MTMwOTA4ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T17:06:48.571Z",
       "first_seen": "2026-12-31T18:29:28.348608+00:00",
-      "last_seen": "2026-12-31T18:29:28.348608+00:00",
+      "last_seen": "2027-01-01T00:05:26.185500+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1467,7 +1647,7 @@
       "url": "https://baiasulhospital.gupy.io/job/eyJqb2JJZCI6MTMwNzgzNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T13:36:25.142Z",
       "first_seen": "2026-12-31T18:29:28.264867+00:00",
-      "last_seen": "2026-12-31T18:29:28.264867+00:00",
+      "last_seen": "2027-01-01T00:05:26.114910+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1482,7 +1662,7 @@
       "url": "https://hospitaloswaldocruz.gupy.io/job/eyJqb2JJZCI6MTMwOTA1MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T13:55:54.690Z",
       "first_seen": "2026-12-31T18:29:28.263532+00:00",
-      "last_seen": "2026-12-31T18:29:28.263532+00:00",
+      "last_seen": "2027-01-01T00:05:26.113641+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1512,7 +1692,7 @@
       "url": "https://br.indeed.com/viewjob?jk=cbdddad411b5f06e",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T00:22:12.316134+00:00",
-      "last_seen": "2026-12-31T18:29:28.613826+00:00",
+      "last_seen": "2027-01-01T00:05:26.361652+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1527,7 +1707,7 @@
       "url": "https://br.indeed.com/viewjob?jk=91099fc226c5403c",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T00:22:12.314437+00:00",
-      "last_seen": "2026-12-31T18:29:28.598938+00:00",
+      "last_seen": "2027-01-01T00:05:26.353895+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1542,7 +1722,7 @@
       "url": "https://br.indeed.com/viewjob?jk=829ff64d02c2d630",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T00:22:12.313168+00:00",
-      "last_seen": "2026-12-31T18:29:28.591330+00:00",
+      "last_seen": "2027-01-01T00:05:26.351450+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1557,7 +1737,7 @@
       "url": "https://br.indeed.com/viewjob?jk=de9444aab3a85910",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T00:22:12.311618+00:00",
-      "last_seen": "2026-12-31T18:29:28.585264+00:00",
+      "last_seen": "2027-01-01T00:05:26.347460+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1572,7 +1752,7 @@
       "url": "https://br.indeed.com/viewjob?jk=6577db5fe497ba12",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T00:22:12.288203+00:00",
-      "last_seen": "2026-12-31T00:22:12.288203+00:00",
+      "last_seen": "2027-01-01T00:05:26.339570+00:00",
       "score": 9,
       "label": "SECUNDÁRIA"
     },
@@ -1587,7 +1767,7 @@
       "url": "https://br.indeed.com/viewjob?jk=bda4a0fcc73e836a",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T00:22:12.286397+00:00",
-      "last_seen": "2026-12-31T18:29:28.569825+00:00",
+      "last_seen": "2027-01-01T00:05:26.331426+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1602,7 +1782,7 @@
       "url": "https://br.indeed.com/viewjob?jk=014014232df2f1d7",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T00:22:12.285357+00:00",
-      "last_seen": "2026-12-31T18:29:28.567508+00:00",
+      "last_seen": "2027-01-01T00:05:26.336818+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1617,7 +1797,7 @@
       "url": "https://br.indeed.com/viewjob?jk=520903a4b7e10054",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T00:22:12.283243+00:00",
-      "last_seen": "2026-12-31T18:29:28.564432+00:00",
+      "last_seen": "2027-01-01T00:05:26.335752+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1632,7 +1812,7 @@
       "url": "https://br.indeed.com/viewjob?jk=59a69c7d5739e284",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T00:22:12.282271+00:00",
-      "last_seen": "2026-12-31T18:29:28.561965+00:00",
+      "last_seen": "2027-01-01T00:05:26.329150+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1827,7 +2007,7 @@
       "url": "https://br.indeed.com/viewjob?jk=bbc84f480851d621",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T00:22:12.240041+00:00",
-      "last_seen": "2026-12-31T18:29:28.536428+00:00",
+      "last_seen": "2027-01-01T00:05:26.321317+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1842,7 +2022,7 @@
       "url": "https://br.indeed.com/viewjob?jk=32ff0ac91e4347b3",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T00:22:12.226031+00:00",
-      "last_seen": "2026-12-31T18:29:28.533126+00:00",
+      "last_seen": "2027-01-01T00:05:26.318399+00:00",
       "score": 14,
       "label": "PRIORIDADE"
     },
@@ -1857,7 +2037,7 @@
       "url": "https://br.indeed.com/viewjob?jk=add07cef7e17cf09",
       "posted_at": "2026-12-29",
       "first_seen": "2026-12-31T00:22:12.215081+00:00",
-      "last_seen": "2026-12-31T18:29:28.491522+00:00",
+      "last_seen": "2027-01-01T00:05:26.312743+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1872,7 +2052,7 @@
       "url": "https://br.indeed.com/viewjob?jk=c04e41c70585ea24",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T00:22:12.213891+00:00",
-      "last_seen": "2026-12-31T18:29:28.488511+00:00",
+      "last_seen": "2027-01-01T00:05:26.310329+00:00",
       "score": 18,
       "label": "PRIORIDADE"
     },
@@ -1887,7 +2067,7 @@
       "url": "https://br.indeed.com/viewjob?jk=d57b0e5f55ebb99f",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T00:22:12.210265+00:00",
-      "last_seen": "2026-12-31T18:29:28.486817+00:00",
+      "last_seen": "2027-01-01T00:05:26.308813+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1902,7 +2082,7 @@
       "url": "https://br.indeed.com/viewjob?jk=3a912899409fcef9",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T00:22:12.209408+00:00",
-      "last_seen": "2026-12-31T18:29:28.485796+00:00",
+      "last_seen": "2027-01-01T00:05:26.307896+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1917,7 +2097,7 @@
       "url": "https://br.indeed.com/viewjob?jk=0c3cb041b601b415",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T00:22:12.208348+00:00",
-      "last_seen": "2026-12-31T18:29:28.484565+00:00",
+      "last_seen": "2027-01-01T00:05:26.306646+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1932,7 +2112,7 @@
       "url": "https://br.indeed.com/viewjob?jk=118c4f127dcaef21",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T00:22:12.201231+00:00",
-      "last_seen": "2026-12-31T18:29:28.481545+00:00",
+      "last_seen": "2027-01-01T00:05:26.304031+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -1947,7 +2127,7 @@
       "url": "https://br.indeed.com/viewjob?jk=15ab6854199b0d4f",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-31T00:22:12.200174+00:00",
-      "last_seen": "2026-12-31T18:29:28.480334+00:00",
+      "last_seen": "2027-01-01T00:05:26.302914+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -2577,7 +2757,7 @@
       "url": "https://cocamar.gupy.io/job/eyJqb2JJZCI6MTMwODk4MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T21:38:04.921Z",
       "first_seen": "2026-12-31T00:22:12.113842+00:00",
-      "last_seen": "2026-12-31T18:29:28.432032+00:00",
+      "last_seen": "2027-01-01T00:05:26.265037+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -2592,7 +2772,7 @@
       "url": "https://suzano.gupy.io/job/eyJqb2JJZCI6MTMwODU3MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T21:41:26.476Z",
       "first_seen": "2026-12-31T00:22:12.112938+00:00",
-      "last_seen": "2026-12-31T18:29:28.428230+00:00",
+      "last_seen": "2027-01-01T00:05:26.263781+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -2607,7 +2787,7 @@
       "url": "https://cocamar.gupy.io/job/eyJqb2JJZCI6MTMwODk4ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T21:57:43.860Z",
       "first_seen": "2026-12-31T00:22:12.111557+00:00",
-      "last_seen": "2026-12-31T18:29:28.426731+00:00",
+      "last_seen": "2027-01-01T00:05:26.262391+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -2622,7 +2802,7 @@
       "url": "https://cocamar.gupy.io/job/eyJqb2JJZCI6MTMwODk4OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T21:59:42.716Z",
       "first_seen": "2026-12-31T00:22:12.110549+00:00",
-      "last_seen": "2026-12-31T18:29:28.425517+00:00",
+      "last_seen": "2027-01-01T00:05:26.261347+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -2637,7 +2817,7 @@
       "url": "https://gpa.gupy.io/job/eyJqb2JJZCI6MTMwODk4NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T21:59:52.034Z",
       "first_seen": "2026-12-31T00:22:12.109386+00:00",
-      "last_seen": "2026-12-31T18:29:28.424314+00:00",
+      "last_seen": "2027-01-01T00:05:26.260312+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -2652,7 +2832,7 @@
       "url": "https://gpa.gupy.io/job/eyJqb2JJZCI6MTMwODk5MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T22:17:24.494Z",
       "first_seen": "2026-12-31T00:22:12.108293+00:00",
-      "last_seen": "2026-12-31T18:29:28.422984+00:00",
+      "last_seen": "2027-01-01T00:05:26.259180+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -2667,7 +2847,7 @@
       "url": "https://scansource.gupy.io/job/eyJqb2JJZCI6MTMwODk5MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T22:32:36.730Z",
       "first_seen": "2026-12-31T00:22:12.107274+00:00",
-      "last_seen": "2026-12-31T18:29:28.421698+00:00",
+      "last_seen": "2027-01-01T00:05:26.257958+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -2682,7 +2862,7 @@
       "url": "https://vempralibbs.gupy.io/job/eyJqb2JJZCI6MTMwODk5ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T23:22:39.365Z",
       "first_seen": "2026-12-31T00:22:12.106228+00:00",
-      "last_seen": "2026-12-31T18:29:28.420430+00:00",
+      "last_seen": "2027-01-01T00:05:26.256792+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -2697,7 +2877,7 @@
       "url": "https://lojasrennersaplural.gupy.io/job/eyJqb2JJZCI6MTMwODkyNzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T19:21:22.138Z",
       "first_seen": "2026-12-31T00:22:12.036103+00:00",
-      "last_seen": "2026-12-31T18:29:28.273662+00:00",
+      "last_seen": "2027-01-01T00:05:26.121892+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -2712,7 +2892,7 @@
       "url": "https://lojasrennersaplural.gupy.io/job/eyJqb2JJZCI6MTMwODkzODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T19:40:18.964Z",
       "first_seen": "2026-12-31T00:22:12.034908+00:00",
-      "last_seen": "2026-12-31T18:29:28.272086+00:00",
+      "last_seen": "2027-01-01T00:05:26.120545+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -2727,7 +2907,7 @@
       "url": "https://irssl.gupy.io/job/eyJqb2JJZCI6MTMwNzY5NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T20:08:50.171Z",
       "first_seen": "2026-12-31T00:22:12.033745+00:00",
-      "last_seen": "2026-12-31T18:29:28.270210+00:00",
+      "last_seen": "2027-01-01T00:05:26.119189+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -2742,7 +2922,7 @@
       "url": "https://lojasrennersaplural.gupy.io/job/eyJqb2JJZCI6MTMwODk1OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T20:12:45.128Z",
       "first_seen": "2026-12-31T00:22:12.032479+00:00",
-      "last_seen": "2026-12-31T18:29:28.268371+00:00",
+      "last_seen": "2027-01-01T00:05:26.117646+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -2757,7 +2937,7 @@
       "url": "https://pantanalagricola.gupy.io/job/eyJqb2JJZCI6MTMwODk4MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T21:24:42.794Z",
       "first_seen": "2026-12-31T00:22:12.030649+00:00",
-      "last_seen": "2026-12-31T18:29:28.266867+00:00",
+      "last_seen": "2027-01-01T00:05:26.116211+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -2772,7 +2952,7 @@
       "url": "https://unidas.gupy.io/job/eyJqb2JJZCI6MTMwODk5NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T23:10:42.042Z",
       "first_seen": "2026-12-31T00:22:12.023109+00:00",
-      "last_seen": "2026-12-31T18:29:28.254884+00:00",
+      "last_seen": "2027-01-01T00:05:26.104762+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -2787,7 +2967,7 @@
       "url": "https://minhabiblioteca.gupy.io/job/eyJqb2JJZCI6MTMwODkzMTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T19:36:06.223Z",
       "first_seen": "2026-12-31T00:22:11.984172+00:00",
-      "last_seen": "2026-12-31T18:29:28.238037+00:00",
+      "last_seen": "2027-01-01T00:05:26.091284+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -2802,7 +2982,7 @@
       "url": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTMwMzYxMTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T19:41:30.000Z",
       "first_seen": "2026-12-31T00:22:11.983007+00:00",
-      "last_seen": "2026-12-31T18:29:28.236744+00:00",
+      "last_seen": "2027-01-01T00:05:26.078671+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -3537,7 +3717,7 @@
       "url": "https://vaga-ja.com/vagas/vero-by-origo/tecnicoa-de-implantacao-junior?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T00:00:00.000Z",
       "first_seen": "2026-12-30T18:19:19.124603+00:00",
-      "last_seen": "2026-12-31T18:29:28.449038+00:00",
+      "last_seen": "2027-01-01T00:05:26.276375+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -3552,7 +3732,7 @@
       "url": "https://brisanet.gupy.io/job/eyJqb2JJZCI6MTMwNzQyNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T14:41:47.893Z",
       "first_seen": "2026-12-30T18:19:19.122993+00:00",
-      "last_seen": "2026-12-31T18:29:28.447615+00:00",
+      "last_seen": "2027-01-01T00:05:26.275018+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -4287,7 +4467,7 @@
       "url": "https://tecmartransportes.gupy.io/job/eyJqb2JJZCI6MTMwODM5NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T11:20:31.019Z",
       "first_seen": "2026-12-30T18:19:18.960175+00:00",
-      "last_seen": "2026-12-31T18:29:28.297000+00:00",
+      "last_seen": "2027-01-01T00:05:26.144560+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -4302,7 +4482,7 @@
       "url": "https://eternizeplanos.gupy.io/job/eyJqb2JJZCI6MTMwODY0ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T12:01:04.782Z",
       "first_seen": "2026-12-30T18:19:18.958871+00:00",
-      "last_seen": "2026-12-31T18:29:28.295677+00:00",
+      "last_seen": "2027-01-01T00:05:26.143217+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -4317,7 +4497,7 @@
       "url": "https://unimedpiracicaba.gupy.io/job/eyJqb2JJZCI6MTMwODY1OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T12:31:47.423Z",
       "first_seen": "2026-12-30T18:19:18.957600+00:00",
-      "last_seen": "2026-12-31T18:29:28.294521+00:00",
+      "last_seen": "2027-01-01T00:05:26.142065+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -4332,7 +4512,7 @@
       "url": "https://farmaciasaojoao.gupy.io/job/eyJqb2JJZCI6MTMwODY1MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T12:37:31.536Z",
       "first_seen": "2026-12-30T18:19:18.956386+00:00",
-      "last_seen": "2026-12-31T18:29:28.293411+00:00",
+      "last_seen": "2027-01-01T00:05:26.140714+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -4347,7 +4527,7 @@
       "url": "https://genesis.gupy.io/job/eyJqb2JJZCI6MTMwODU5MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T13:33:45.845Z",
       "first_seen": "2026-12-30T18:19:18.955090+00:00",
-      "last_seen": "2026-12-31T18:29:28.291970+00:00",
+      "last_seen": "2027-01-01T00:05:26.139452+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -4362,7 +4542,7 @@
       "url": "https://vagasisasaude.gupy.io/job/eyJqb2JJZCI6MTMwNjMyMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T13:41:01.539Z",
       "first_seen": "2026-12-30T18:19:18.953499+00:00",
-      "last_seen": "2026-12-31T18:29:28.290685+00:00",
+      "last_seen": "2027-01-01T00:05:26.138047+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -4377,7 +4557,7 @@
       "url": "https://farmetc.gupy.io/job/eyJqb2JJZCI6MTMwODc0NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T14:08:55.965Z",
       "first_seen": "2026-12-30T18:19:18.950961+00:00",
-      "last_seen": "2026-12-31T18:29:28.287881+00:00",
+      "last_seen": "2027-01-01T00:05:26.135420+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -4392,7 +4572,7 @@
       "url": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTMwODc0OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T14:16:00.287Z",
       "first_seen": "2026-12-30T18:19:18.949311+00:00",
-      "last_seen": "2026-12-31T18:29:28.286214+00:00",
+      "last_seen": "2027-01-01T00:05:26.133807+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -4407,7 +4587,7 @@
       "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTMwODI1MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T14:23:26.876Z",
       "first_seen": "2026-12-30T18:19:18.948280+00:00",
-      "last_seen": "2026-12-31T18:29:28.285114+00:00",
+      "last_seen": "2027-01-01T00:05:26.132721+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -4422,7 +4602,7 @@
       "url": "https://yep.gupy.io/job/eyJqb2JJZCI6MTMwODc5MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T15:13:41.142Z",
       "first_seen": "2026-12-30T18:19:18.945386+00:00",
-      "last_seen": "2026-12-31T18:29:28.282384+00:00",
+      "last_seen": "2027-01-01T00:05:26.129981+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -4437,7 +4617,7 @@
       "url": "https://vagas-mrveco.gupy.io/job/eyJqb2JJZCI6MTI5ODk0MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T17:15:28.564Z",
       "first_seen": "2026-12-30T18:19:18.943960+00:00",
-      "last_seen": "2026-12-31T18:29:28.281080+00:00",
+      "last_seen": "2027-01-01T00:05:26.128751+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -4452,7 +4632,7 @@
       "url": "https://caedu.gupy.io/job/eyJqb2JJZCI6MTMwNzYxMTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T17:17:09.074Z",
       "first_seen": "2026-12-30T18:19:18.941292+00:00",
-      "last_seen": "2026-12-31T18:29:28.278327+00:00",
+      "last_seen": "2027-01-01T00:05:26.126132+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -4467,7 +4647,7 @@
       "url": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTMwODczODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T17:26:23.493Z",
       "first_seen": "2026-12-30T18:19:18.939663+00:00",
-      "last_seen": "2026-12-31T18:29:28.276807+00:00",
+      "last_seen": "2027-01-01T00:05:26.124775+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -4482,7 +4662,7 @@
       "url": "https://grupoenergisa.gupy.io/job/eyJqb2JJZCI6MTMwODg0NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T18:05:16.239Z",
       "first_seen": "2026-12-30T18:19:18.938349+00:00",
-      "last_seen": "2026-12-31T18:29:28.275375+00:00",
+      "last_seen": "2027-01-01T00:05:26.123390+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -4497,7 +4677,7 @@
       "url": "https://semparar.gupy.io/job/eyJqb2JJZCI6MTMwODY1OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T12:38:00.238Z",
       "first_seen": "2026-12-30T18:19:18.931821+00:00",
-      "last_seen": "2026-12-31T18:29:28.256843+00:00",
+      "last_seen": "2027-01-01T00:05:26.106417+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -4512,7 +4692,7 @@
       "url": "https://cepel.gupy.io/job/eyJqb2JJZCI6MTMwODY5MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T14:03:38.694Z",
       "first_seen": "2026-12-30T18:19:18.910369+00:00",
-      "last_seen": "2026-12-31T18:29:28.241557+00:00",
+      "last_seen": "2027-01-01T00:05:26.095112+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -4527,7 +4707,7 @@
       "url": "https://equatorialenergia.gupy.io/job/eyJqb2JJZCI6MTMwODc5NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T17:41:42.896Z",
       "first_seen": "2026-12-30T18:19:18.908853+00:00",
-      "last_seen": "2026-12-31T18:29:28.239652+00:00",
+      "last_seen": "2027-01-01T00:05:26.093741+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -5502,7 +5682,7 @@
       "url": "https://bap.gupy.io/job/eyJqb2JJZCI6MTMwODM4NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T18:49:46.697Z",
       "first_seen": "2026-12-30T00:13:03.308784+00:00",
-      "last_seen": "2026-12-31T18:29:28.451629+00:00",
+      "last_seen": "2027-01-01T00:05:26.286846+00:00",
       "score": 9,
       "label": "SECUNDÁRIA"
     },
@@ -5517,7 +5697,7 @@
       "url": "https://atento.gupy.io/job/eyJqb2JJZCI6MTMwODQ4NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T19:09:08.615Z",
       "first_seen": "2026-12-30T00:13:03.297421+00:00",
-      "last_seen": "2026-12-31T18:29:28.434567+00:00",
+      "last_seen": "2027-01-01T00:05:26.266410+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -6177,7 +6357,7 @@
       "url": "https://spdmpaisfor.gupy.io/job/eyJqb2JJZCI6MTMwODQ4MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T18:56:50.100Z",
       "first_seen": "2026-12-30T00:13:03.196139+00:00",
-      "last_seen": "2026-12-31T18:29:28.316109+00:00",
+      "last_seen": "2027-01-01T00:05:26.160999+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -6192,7 +6372,7 @@
       "url": "https://unimedgrandeflorianopolis.gupy.io/job/eyJqb2JJZCI6MTMwNjEzNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T19:09:47.808Z",
       "first_seen": "2026-12-30T00:13:03.194840+00:00",
-      "last_seen": "2026-12-31T18:29:28.314664+00:00",
+      "last_seen": "2027-01-01T00:05:26.159775+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -6207,7 +6387,7 @@
       "url": "https://tecban.gupy.io/job/eyJqb2JJZCI6MTMwODExODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T19:15:34.141Z",
       "first_seen": "2026-12-30T00:13:03.192600+00:00",
-      "last_seen": "2026-12-31T18:29:28.313361+00:00",
+      "last_seen": "2027-01-01T00:05:26.158486+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -6222,7 +6402,7 @@
       "url": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTMwODQzNzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T19:53:54.109Z",
       "first_seen": "2026-12-30T00:13:03.191425+00:00",
-      "last_seen": "2026-12-31T18:29:28.310227+00:00",
+      "last_seen": "2027-01-01T00:05:26.155856+00:00",
       "score": 21,
       "label": "PRIORIDADE"
     },
@@ -6237,7 +6417,7 @@
       "url": "https://vibra.gupy.io/job/eyJqb2JJZCI6MTMwODUyNzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T19:57:26.104Z",
       "first_seen": "2026-12-30T00:13:03.189770+00:00",
-      "last_seen": "2026-12-31T18:29:28.307750+00:00",
+      "last_seen": "2027-01-01T00:05:26.153629+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -6252,7 +6432,7 @@
       "url": "https://logisticagpa.gupy.io/job/eyJqb2JJZCI6MTMwNDg5MzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T20:04:24.942Z",
       "first_seen": "2026-12-30T00:13:03.188639+00:00",
-      "last_seen": "2026-12-31T18:29:28.306482+00:00",
+      "last_seen": "2027-01-01T00:05:26.152407+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -6267,7 +6447,7 @@
       "url": "https://vibraenergia.gupy.io/job/eyJqb2JJZCI6MTMwODUzNTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T20:17:54.566Z",
       "first_seen": "2026-12-30T00:13:03.187549+00:00",
-      "last_seen": "2026-12-31T18:29:28.305016+00:00",
+      "last_seen": "2027-01-01T00:05:26.151210+00:00",
       "score": 15,
       "label": "PRIORIDADE"
     },
@@ -6282,7 +6462,7 @@
       "url": "https://restaurantemc.gupy.io/job/eyJqb2JJZCI6MTMwODU0NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T20:20:25.721Z",
       "first_seen": "2026-12-30T00:13:03.185551+00:00",
-      "last_seen": "2026-12-31T18:29:28.301425+00:00",
+      "last_seen": "2027-01-01T00:05:26.148488+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -6297,7 +6477,7 @@
       "url": "https://vertin.gupy.io/job/eyJqb2JJZCI6MTMwODU2MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T20:53:33.309Z",
       "first_seen": "2026-12-30T00:13:03.184416+00:00",
-      "last_seen": "2026-12-31T18:29:28.300012+00:00",
+      "last_seen": "2027-01-01T00:05:26.147311+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -6312,7 +6492,7 @@
       "url": "https://grupoenergisa.gupy.io/job/eyJqb2JJZCI6MTMwODU5MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T22:56:38.899Z",
       "first_seen": "2026-12-30T00:13:03.183351+00:00",
-      "last_seen": "2026-12-31T18:29:28.298548+00:00",
+      "last_seen": "2027-01-01T00:05:26.146035+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -6327,7 +6507,7 @@
       "url": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTMwODUzNDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T20:21:04.676Z",
       "first_seen": "2026-12-30T00:13:03.169023+00:00",
-      "last_seen": "2026-12-31T18:29:28.250774+00:00",
+      "last_seen": "2027-01-01T00:05:26.102095+00:00",
       "score": 12,
       "label": "PRIORIDADE"
     },
@@ -6342,7 +6522,7 @@
       "url": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTMwODU0NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T20:38:49.156Z",
       "first_seen": "2026-12-30T00:13:03.166781+00:00",
-      "last_seen": "2026-12-31T18:29:28.248034+00:00",
+      "last_seen": "2027-01-01T00:05:26.099644+00:00",
       "score": 13,
       "label": "PRIORIDADE"
     },
@@ -6372,7 +6552,7 @@
       "url": "https://grupoenergisa.gupy.io/job/eyJqb2JJZCI6MTMwODU4ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T22:31:05.357Z",
       "first_seen": "2026-12-30T00:13:03.157581+00:00",
-      "last_seen": "2026-12-31T18:29:28.243191+00:00",
+      "last_seen": "2027-01-01T00:05:26.096513+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -7347,7 +7527,7 @@
       "url": "https://valenetcarreiras.gupy.io/job/eyJqb2JJZCI6MTMwNTk1NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T13:41:55.051Z",
       "first_seen": "2026-12-29T18:36:17.383411+00:00",
-      "last_seen": "2026-12-31T18:29:28.455720+00:00",
+      "last_seen": "2027-01-01T00:05:26.291052+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -7362,7 +7542,7 @@
       "url": "https://vagasmaispetoficial.gupy.io/job/eyJqb2JJZCI6MTMwODQzMDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T17:58:26.747Z",
       "first_seen": "2026-12-29T18:36:17.382422+00:00",
-      "last_seen": "2026-12-31T18:29:28.454516+00:00",
+      "last_seen": "2027-01-01T00:05:26.289902+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -7377,7 +7557,7 @@
       "url": "https://targetsistemas.gupy.io/job/eyJqb2JJZCI6MTMwODQ0MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T18:27:23.766Z",
       "first_seen": "2026-12-29T18:36:17.381193+00:00",
-      "last_seen": "2026-12-31T18:29:28.453184+00:00",
+      "last_seen": "2027-01-01T00:05:26.288476+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -7392,7 +7572,7 @@
       "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwODE3NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T11:53:18.404Z",
       "first_seen": "2026-12-29T18:36:17.377666+00:00",
-      "last_seen": "2026-12-31T18:29:28.444557+00:00",
+      "last_seen": "2027-01-01T00:05:26.273645+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -7407,7 +7587,7 @@
       "url": "https://vagasbrasiltecpar.gupy.io/job/eyJqb2JJZCI6MTMwODM5NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T17:16:11.280Z",
       "first_seen": "2026-12-29T18:36:17.376390+00:00",
-      "last_seen": "2026-12-31T18:29:28.442743+00:00",
+      "last_seen": "2027-01-01T00:05:26.272182+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -7437,7 +7617,7 @@
       "url": "https://carreirascopaenergia.gupy.io/job/eyJqb2JJZCI6MTMwODMyOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T16:30:33.518Z",
       "first_seen": "2026-12-29T18:36:17.371747+00:00",
-      "last_seen": "2026-12-31T18:29:28.437767+00:00",
+      "last_seen": "2027-01-01T00:05:26.269268+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -7452,7 +7632,7 @@
       "url": "https://baiasulhospital.gupy.io/job/eyJqb2JJZCI6MTMwNzI3NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T18:19:48.140Z",
       "first_seen": "2026-12-29T18:36:17.369963+00:00",
-      "last_seen": "2026-12-31T18:29:28.436303+00:00",
+      "last_seen": "2027-01-01T00:05:26.267865+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -8292,7 +8472,7 @@
       "url": "https://cocamarmaquinas.gupy.io/job/eyJqb2JJZCI6MTMwODE3MDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T11:45:49.769Z",
       "first_seen": "2026-12-29T18:36:17.262351+00:00",
-      "last_seen": "2026-12-31T18:29:28.337446+00:00",
+      "last_seen": "2027-01-01T00:05:26.181925+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -8307,7 +8487,7 @@
       "url": "https://sesigo.gupy.io/job/eyJqb2JJZCI6MTMwMDk5NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T11:49:03.856Z",
       "first_seen": "2026-12-29T18:36:17.261311+00:00",
-      "last_seen": "2026-12-31T18:29:28.336120+00:00",
+      "last_seen": "2027-01-01T00:05:26.180798+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -8322,7 +8502,7 @@
       "url": "https://lojasrennersaplural.gupy.io/job/eyJqb2JJZCI6MTMwODE3NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T11:56:31.605Z",
       "first_seen": "2026-12-29T18:36:17.260043+00:00",
-      "last_seen": "2026-12-31T18:29:28.334227+00:00",
+      "last_seen": "2027-01-01T00:05:26.179340+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -8337,7 +8517,7 @@
       "url": "https://lojasrennersaplural.gupy.io/job/eyJqb2JJZCI6MTMwODE3NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T12:00:01.101Z",
       "first_seen": "2026-12-29T18:36:17.258829+00:00",
-      "last_seen": "2026-12-31T18:29:28.332764+00:00",
+      "last_seen": "2027-01-01T00:05:26.178045+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -8352,7 +8532,7 @@
       "url": "https://vilanova.gupy.io/job/eyJqb2JJZCI6MTMwMjc3MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T12:04:03.785Z",
       "first_seen": "2026-12-29T18:36:17.257706+00:00",
-      "last_seen": "2026-12-31T18:29:28.331450+00:00",
+      "last_seen": "2027-01-01T00:05:26.176821+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -8382,7 +8562,7 @@
       "url": "https://loxambr.gupy.io/job/eyJqb2JJZCI6MTMwNjQzODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T13:17:49.761Z",
       "first_seen": "2026-12-29T18:36:17.255224+00:00",
-      "last_seen": "2026-12-31T18:29:28.330050+00:00",
+      "last_seen": "2027-01-01T00:05:26.175569+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -8397,7 +8577,7 @@
       "url": "https://solarcocacola.gupy.io/job/eyJqb2JJZCI6MTI5OTYzODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T13:20:25.717Z",
       "first_seen": "2026-12-29T18:36:17.253819+00:00",
-      "last_seen": "2026-12-31T18:29:28.328480+00:00",
+      "last_seen": "2027-01-01T00:05:26.173928+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -8412,7 +8592,7 @@
       "url": "https://loxambr.gupy.io/job/eyJqb2JJZCI6MTMwNzczNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T13:29:50.709Z",
       "first_seen": "2026-12-29T18:36:17.252567+00:00",
-      "last_seen": "2026-12-31T18:29:28.326986+00:00",
+      "last_seen": "2027-01-01T00:05:26.168997+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -8427,7 +8607,7 @@
       "url": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwODMyOTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T15:15:00.098Z",
       "first_seen": "2026-12-29T18:36:17.251160+00:00",
-      "last_seen": "2026-12-31T18:29:28.325281+00:00",
+      "last_seen": "2027-01-01T00:05:26.167440+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -8442,7 +8622,7 @@
       "url": "https://votorantimcimentos.gupy.io/job/eyJqb2JJZCI6MTMwNjU4OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T15:30:05.012Z",
       "first_seen": "2026-12-29T18:36:17.250100+00:00",
-      "last_seen": "2026-12-31T18:29:28.323949+00:00",
+      "last_seen": "2027-01-01T00:05:26.166273+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -8487,7 +8667,7 @@
       "url": "https://logcp.gupy.io/job/eyJqb2JJZCI6MTMwODQyNzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T18:15:01.104Z",
       "first_seen": "2026-12-29T18:36:17.246663+00:00",
-      "last_seen": "2026-12-31T18:29:28.322509+00:00",
+      "last_seen": "2027-01-01T00:05:26.164961+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -8502,7 +8682,7 @@
       "url": "https://grupoenergisa.gupy.io/job/eyJqb2JJZCI6MTMwODQ0NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T18:28:16.472Z",
       "first_seen": "2026-12-29T18:36:17.244425+00:00",
-      "last_seen": "2026-12-31T18:29:28.317524+00:00",
+      "last_seen": "2027-01-01T00:05:26.162398+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -8517,7 +8697,7 @@
       "url": "https://neohype.gupy.io/job/eyJqb2JJZCI6MTMwODMzNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T16:04:30.090Z",
       "first_seen": "2026-12-29T18:36:17.240929+00:00",
-      "last_seen": "2026-12-31T18:29:28.262340+00:00",
+      "last_seen": "2027-01-01T00:05:26.112374+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -8532,7 +8712,7 @@
       "url": "https://minervafoods.gupy.io/job/eyJqb2JJZCI6MTMwODM3NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T17:29:23.676Z",
       "first_seen": "2026-12-29T18:36:17.236880+00:00",
-      "last_seen": "2026-12-31T18:29:28.260891+00:00",
+      "last_seen": "2027-01-01T00:05:26.110880+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -8547,7 +8727,7 @@
       "url": "https://l8group.gupy.io/job/eyJqb2JJZCI6MTMwODQ2MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T18:35:00.431Z",
       "first_seen": "2026-12-29T18:36:17.235779+00:00",
-      "last_seen": "2026-12-31T18:29:28.259332+00:00",
+      "last_seen": "2027-01-01T00:05:26.109388+00:00",
       "score": 18,
       "label": "PRIORIDADE"
     },
@@ -8562,7 +8742,7 @@
       "url": "https://diase.gupy.io/job/eyJqb2JJZCI6MTMwODE3MDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T13:14:45.260Z",
       "first_seen": "2026-12-29T18:36:17.224469+00:00",
-      "last_seen": "2026-12-31T18:29:28.234887+00:00",
+      "last_seen": "2027-01-01T00:05:25.909542+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -27027,7 +27207,7 @@
       "url": "https://caedu.gupy.io/job/eyJqb2JJZCI6MTMwODIzNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T11:25:13.548Z",
       "first_seen": "2026-12-22T17:54:22.534768+00:00",
-      "last_seen": "2026-12-31T18:29:28.405320+00:00",
+      "last_seen": "2027-01-01T00:05:26.244129+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -39987,7 +40167,7 @@
       "url": "https://br.indeed.com/viewjob?jk=3e5d804aa6e09d90",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-17T22:41:49.535891+00:00",
-      "last_seen": "2026-12-31T18:29:28.594458+00:00",
+      "last_seen": "2027-01-01T00:05:26.346418+00:00",
       "score": 10,
       "label": "SECUNDÁRIA"
     },
@@ -58467,7 +58647,7 @@
       "url": "https://assai.gupy.io/job/eyJqb2JJZCI6MTMwODk5MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T11:15:15.224Z",
       "first_seen": "2026-12-12T04:00:00.110824+00:00",
-      "last_seen": "2026-12-31T18:29:28.412584+00:00",
+      "last_seen": "2027-01-01T00:05:26.250068+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -62862,7 +63042,7 @@
       "url": "https://br.indeed.com/viewjob?jk=f27d2810b8628d9c",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-10T01:22:12.982864+00:00",
-      "last_seen": "2026-12-31T18:29:28.528195+00:00",
+      "last_seen": "2027-01-01T00:05:26.314341+00:00",
       "score": 7,
       "label": "SECUNDÁRIA"
     },
@@ -64257,7 +64437,7 @@
       "url": "https://caedu.gupy.io/job/eyJqb2JJZCI6MTMwODU1NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T11:23:25.654Z",
       "first_seen": "2026-12-10T01:22:12.898907+00:00",
-      "last_seen": "2026-12-31T18:29:28.410076+00:00",
+      "last_seen": "2027-01-01T00:05:26.247632+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -65800,9 +65980,9 @@
       "company": "Águas do Rio",
       "location": "Rio de Janeiro, Rio de Janeiro, Brazil",
       "url": "https://www.linkedin.com/jobs/view/4499026390",
-      "posted_at": "2026-12-08",
+      "posted_at": "2026-12-30",
       "first_seen": "2026-12-08T22:17:03.650341+00:00",
-      "last_seen": "2026-12-08T22:17:03.650341+00:00",
+      "last_seen": "2027-01-01T00:05:26.298855+00:00",
       "score": 7,
       "label": "SECUNDÁRIA"
     },
@@ -75432,7 +75612,7 @@
       "url": "https://br.indeed.com/viewjob?jk=1a96e0db5e51bc08",
       "posted_at": "2026-12-30",
       "first_seen": "2026-12-04T19:39:04.272215+00:00",
-      "last_seen": "2026-12-31T18:29:28.597431+00:00",
+      "last_seen": "2027-01-01T00:05:26.352606+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -79572,7 +79752,7 @@
       "url": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTMwMjcwNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T13:32:12.932Z",
       "first_seen": "2026-12-04T08:29:49.427048+00:00",
-      "last_seen": "2026-12-31T18:29:28.441032+00:00",
+      "last_seen": "2027-01-01T00:05:26.270843+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -89427,7 +89607,7 @@
       "url": "https://restaurantemc.gupy.io/job/eyJqb2JJZCI6MTMwODczMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T13:50:13.527Z",
       "first_seen": "2026-11-30T23:57:53.963847+00:00",
-      "last_seen": "2026-12-31T18:29:28.289360+00:00",
+      "last_seen": "2027-01-01T00:05:26.136731+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -98007,7 +98187,7 @@
       "url": "https://br.indeed.com/viewjob?jk=711b108875ddea68",
       "posted_at": "2026-12-30",
       "first_seen": "2026-11-26T20:02:09.813666+00:00",
-      "last_seen": "2026-12-31T18:29:28.535083+00:00",
+      "last_seen": "2027-01-01T00:05:26.320174+00:00",
       "score": 9,
       "label": "SECUNDÁRIA"
     },
@@ -107727,7 +107907,7 @@
       "url": "https://restaurantemc.gupy.io/job/eyJqb2JJZCI6MTMwODc4ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T14:50:07.666Z",
       "first_seen": "2026-11-24T21:02:10.027109+00:00",
-      "last_seen": "2026-12-31T18:29:28.283724+00:00",
+      "last_seen": "2027-01-01T00:05:26.131342+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -229977,7 +230157,7 @@
       "url": "https://restaurantemc.gupy.io/job/eyJqb2JJZCI6MTMwODQ2MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T18:25:09.725Z",
       "first_seen": "2026-11-14T00:15:32.144103+00:00",
-      "last_seen": "2026-12-31T18:29:28.320846+00:00",
+      "last_seen": "2027-01-01T00:05:26.163594+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -247479,10 +247659,10 @@
       "title": "Especialista Comercial (L'Oréal Luxo) - Época Cosméticos",
       "company": "Magalu",
       "location": "Rio de Janeiro, Rio de Janeiro, Brazil",
-      "url": "https://www.linkedin.com/jobs/view/4490365397",
-      "posted_at": "2026-11-12",
+      "url": "https://www.linkedin.com/jobs/view/4507529331",
+      "posted_at": "2026-12-30",
       "first_seen": "2026-11-13T00:01:20.846438+00:00",
-      "last_seen": "2026-11-13T18:27:25.523917+00:00",
+      "last_seen": "2027-01-01T00:05:26.300727+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -251322,7 +251502,7 @@
       "url": "https://br.indeed.com/viewjob?jk=f50bad39331b3414",
       "posted_at": "2026-12-30",
       "first_seen": "2026-11-12T18:46:09.948344+00:00",
-      "last_seen": "2026-12-31T18:29:28.563380+00:00",
+      "last_seen": "2027-01-01T00:05:26.330319+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -287934,10 +288114,10 @@
       "title": "COMMERCIAL EXCELLENCE MANAGER",
       "company": "Fresenius Medical Care",
       "location": "Greater Rio de Janeiro",
-      "url": "https://www.linkedin.com/jobs/view/4489174838",
-      "posted_at": "2026-11-10",
+      "url": "https://www.linkedin.com/jobs/view/4507399954",
+      "posted_at": "2026-12-30",
       "first_seen": "2026-11-10T18:31:41.981169+00:00",
-      "last_seen": "2026-11-10T23:57:18.115165+00:00",
+      "last_seen": "2027-01-01T00:05:26.296564+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -301617,7 +301797,7 @@
       "url": "https://grupoverona.gupy.io/job/eyJqb2JJZCI6MTMwODg0ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-30T17:15:29.333Z",
       "first_seen": "2026-11-09T21:21:29.754483+00:00",
-      "last_seen": "2026-12-31T18:29:28.279586+00:00",
+      "last_seen": "2027-01-01T00:05:26.127349+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -327837,7 +328017,7 @@
       "url": "https://gpa.gupy.io/job/eyJqb2JJZCI6MTMwOTA4OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T17:21:29.829Z",
       "first_seen": "2026-11-06T23:41:47.438804+00:00",
-      "last_seen": "2026-12-31T18:29:28.347147+00:00",
+      "last_seen": "2027-01-01T00:05:26.184233+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -336867,7 +337047,7 @@
       "url": "https://br.indeed.com/viewjob?jk=d35a4be144cb353c",
       "posted_at": "2026-12-30",
       "first_seen": "2026-11-05T23:59:05.823217+00:00",
-      "last_seen": "2026-12-31T18:29:28.568743+00:00",
+      "last_seen": "2027-01-01T00:05:26.337807+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -384732,7 +384912,7 @@
       "url": "https://br.indeed.com/viewjob?jk=5945205d408c867f",
       "posted_at": "2026-12-30",
       "first_seen": "2026-11-03T18:17:37.633759+00:00",
-      "last_seen": "2026-12-31T18:29:28.600260+00:00",
+      "last_seen": "2027-01-01T00:05:26.362804+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -427137,7 +427317,7 @@
       "url": "https://caedu.gupy.io/job/eyJqb2JJZCI6MTMwODE1NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T10:08:13.754Z",
       "first_seen": "2026-10-30T16:59:41.201250+00:00",
-      "last_seen": "2026-12-31T18:29:28.418838+00:00",
+      "last_seen": "2027-01-01T00:05:26.255303+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -469375,9 +469555,9 @@
       "company": "Eneva",
       "location": "Greater Rio de Janeiro",
       "url": "https://www.linkedin.com/jobs/view/4484200260",
-      "posted_at": "2026-11-18",
+      "posted_at": "2026-12-31",
       "first_seen": "2026-10-27T22:54:12.900756+00:00",
-      "last_seen": "2026-11-18T19:17:11.361564+00:00",
+      "last_seen": "2027-01-01T00:05:26.294736+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -502902,7 +503082,7 @@
       "url": "https://cencosudbrasil.gupy.io/job/eyJqb2JJZCI6MTMwMjk2MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T15:19:20.778Z",
       "first_seen": "2026-10-23T21:55:15.988729+00:00",
-      "last_seen": "2026-12-31T18:29:28.352641+00:00",
+      "last_seen": "2027-01-01T00:05:26.189028+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -504867,7 +505047,7 @@
       "url": "https://br.indeed.com/viewjob?jk=e4f042da6cf53435",
       "posted_at": "2026-12-30",
       "first_seen": "2026-10-23T15:41:27.509764+00:00",
-      "last_seen": "2026-12-31T18:29:28.571346+00:00",
+      "last_seen": "2027-01-01T00:05:26.332897+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -512697,7 +512877,7 @@
       "url": "https://assai.gupy.io/job/eyJqb2JJZCI6MTMwNjk4MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T11:46:02.083Z",
       "first_seen": "2026-10-22T22:12:46.391258+00:00",
-      "last_seen": "2026-12-31T18:29:28.393195+00:00",
+      "last_seen": "2027-01-01T00:05:26.233988+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -534027,7 +534207,7 @@
       "url": "https://caedu.gupy.io/job/eyJqb2JJZCI6MTMwNzg2MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T11:28:35.168Z",
       "first_seen": "2026-10-19T22:50:50.635727+00:00",
-      "last_seen": "2026-12-31T18:29:28.400616+00:00",
+      "last_seen": "2027-01-01T00:05:26.240430+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -539217,7 +539397,7 @@
       "url": "https://caedu.gupy.io/job/eyJqb2JJZCI6MTMwNzgyNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T11:30:13.548Z",
       "first_seen": "2026-10-19T17:23:56.965636+00:00",
-      "last_seen": "2026-12-31T18:29:28.397602+00:00",
+      "last_seen": "2027-01-01T00:05:26.237917+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -592587,7 +592767,7 @@
       "url": "https://assai.gupy.io/job/eyJqb2JJZCI6MTMwNjI3MjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-31T12:02:07.088Z",
       "first_seen": "2026-10-08T17:48:09.856716+00:00",
-      "last_seen": "2026-12-31T18:29:28.390565+00:00",
+      "last_seen": "2027-01-01T00:05:26.231653+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
@@ -608022,7 +608202,7 @@
       "url": "https://cocamar.gupy.io/job/eyJqb2JJZCI6MTMwODU0MjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "posted_at": "2026-12-29T20:16:04.857Z",
       "first_seen": "2026-10-07T07:07:21.749924+00:00",
-      "last_seen": "2026-12-31T18:29:28.252135+00:00",
+      "last_seen": "2027-01-01T00:05:26.103453+00:00",
       "score": 0,
       "label": "DESCARTADA"
     },
